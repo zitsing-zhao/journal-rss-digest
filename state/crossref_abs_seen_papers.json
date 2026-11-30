@@ -29245,12 +29245,145 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-11-01",
       "first_seen": "2026-11-29T10:18:12.037381+00:00"
+    },
+    "10.1111/jofi.70102": {
+      "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
+      "journal": "The Journal of Finance",
+      "abs_journal_title": "Journal of Finance",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1007/s11192-026-05901-w": {
+      "title": "Taxonomy-aligned topic representation and trend forecasting with large language models",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1007/s11192-026-05906-5": {
+      "title": "Identifying medical literature with high clinical impact: an interpretable machine learning framework",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1080/00130095.2026.2755043": {
+      "title": "Boston and the Making of a Global City",
+      "journal": "Economic Geography",
+      "abs_journal_title": "Economic Geography",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/1467-8551.70132": {
+      "title": "Management Education for Epistemic and Social Change: Learning From Climate Activists",
+      "journal": "British Journal of Management",
+      "abs_journal_title": "British Journal of Management",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/1467-8551.70130": {
+      "title": "CEO Personal Income Taxes and Real Earnings Management",
+      "journal": "British Journal of Management",
+      "abs_journal_title": "British Journal of Management",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1017/s0007123426101689": {
+      "title": "The First Wave of Globalization and Electoral Populism in the United States – ERRATUM",
+      "journal": "British Journal of Political Science",
+      "abs_journal_title": "British Journal of Political Science",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/puar.70242": {
+      "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points",
+      "journal": "Public Administration Review",
+      "abs_journal_title": "Public Administration Review",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1177/10422587261508798": {
+      "title": "When Family Weighs In: Family Feedback and Entrepreneurial Opportunity Evaluation",
+      "journal": "Entrepreneurship Theory and Practice",
+      "abs_journal_title": "Entrepreneurship Theory and Practice",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1177/09500170261462730": {
+      "title": "Outside the Home: The Role of Workplace and Industry Policies on Time Spent on Unpaid Work",
+      "journal": "Work, Employment and Society",
+      "abs_journal_title": "Work, Employment and Society",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1080/02678373.2026.2765843": {
+      "title": "Reciprocal effects between workload stressors and fatigue: dynamically modelling overload and underload in an extreme work environment",
+      "journal": "Work &amp; Stress",
+      "abs_journal_title": "Work and Stress",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1007/s11192-026-05904-7": {
+      "title": "Global social media dialogues on artificial intelligence research: the Quadruple Helix perspective",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70436": {
+      "title": "Spatiotemporal Dynamics of Social Vulnerability in Rio Grande do Sul, Brazil: Persistent Socioeconomic and Infrastructure Inequalities",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70435": {
+      "title": "Social Disparities in Hazard Adaptation: The Impact of Hukou Status on Human Mobility in Response to Climate Change‐Associated Hazards",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70419": {
+      "title": "Similar Physical Conditions, Different Administrative Treatment: An Empirical Audit of France's Natural Disaster Recognition System",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70423": {
+      "title": "Redefining Risk Exposure in Motor Insurance: The Case for Travel Time Over Distance",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70438": {
+      "title": "Probabilistic Assessment of Human Health Risks From Heavy Metal Contamination in Groundwater Using Monte‐Carlo Simulation in Rajpura, Punjab, India",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/risa.70433": {
+      "title": "Landslide Susceptibility Modeling Based on a Bayesian Convolutional Neural Network With Kepler and African Vultures Metaheuristic Optimization Algorithms",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
+    },
+    "10.1111/1467-8551.70131": {
+      "title": "Recognising the Service of Our Reviewers",
+      "journal": "British Journal of Management",
+      "abs_journal_title": "British Journal of Management",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30T11:31:27.850776+00:00"
     }
   },
-  "last_run": "2026-11-29T10:18:12.037381+00:00",
+  "last_run": "2026-11-30T11:31:27.850776+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-29"
+    "start_date": "2026-11-29",
+    "end_date": "2026-11-30"
   }
 }
