@@ -30106,12 +30106,299 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-11-01",
       "first_seen": "2026-12-01T19:10:42.312341+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106670": {
+      "title": "Trusted but unfunded: Visionary and adversity rhetoric in entrepreneurial pitches",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106669": {
+      "title": "Even taxpayers benefit from subsidising credit-rationed entrepreneurs",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106665": {
+      "title": "Digital transformation and entrepreneurial boundary formation: Evidence from foreign-partner sourcing in international new ventures",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.joi.2026.101906": {
+      "title": "Inferring gender from author names with local LLMs: A multi-model evaluation",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.leaqua.2026.102009": {
+      "title": "How, when, and for whom do faces matter? a systematic assessment of face-to-trait inferences in organizational leadership contexts",
+      "journal": "The Leadership Quarterly",
+      "abs_journal_title": "Leadership Quarterly",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.jeconom.2026.106356": {
+      "title": "Policy learning for optimal dynamic treatment regimes with observational data",
+      "journal": "Journal of Econometrics",
+      "abs_journal_title": "Journal of Econometrics",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.jeconom.2026.106357": {
+      "title": "A generalized argmax theorem",
+      "journal": "Journal of Econometrics",
+      "abs_journal_title": "Journal of Econometrics",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.jfineco.2026.104414": {
+      "title": "Corporate bond flipping",
+      "journal": "Journal of Financial Economics",
+      "abs_journal_title": "Journal of Financial Economics",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1002/smj.70146": {
+      "title": "The image makers: Demand‐led standardization for ecosystem alignment and innovation",
+      "journal": "Strategic Management Journal",
+      "abs_journal_title": "Strategic Management Journal",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1287/opre.2024.1192": {
+      "title": "Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1287/opre.2024.1240": {
+      "title": "Controlling Tail Risk In Online Ski-Rental",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1287/mnsc.2023.04262": {
+      "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1287/mnsc.2024.07404": {
+      "title": "Invitation to Search or Purchase? Optimal Multiattribute Advertising",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1177/01492063261503495": {
+      "title": "Driving Violence or Building Peace: A Dynamic Role Framework of Business in Conflict Settings",
+      "journal": "Journal of Management",
+      "abs_journal_title": "Journal of Management",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1177/10422587261500353": {
+      "title": "Hybrid Entrepreneurship, Gender, and Sexual Orientation: A Replication and Extension of Folta et al. (2010)",
+      "journal": "Entrepreneurship Theory and Practice",
+      "abs_journal_title": "Entrepreneurship Theory and Practice",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.5465/amj.2024.1521": {
+      "title": "When Practices of Care Come to Signify Harm: Meaning Inversion and the Entanglement between Means and Ends in Child Welfare Organizations",
+      "journal": "Academy of Management Journal",
+      "abs_journal_title": "Academy of Management Journal",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1007/s11192-026-05894-6": {
+      "title": "Mapping the rise of corporate science in China: an analysis of firm-affiliated publications",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1007/s11192-026-05921-6": {
+      "title": "Does open data enable open science? a semantic structural diagnosis of public science and technology metadata",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1007/s11192-026-05872-y": {
+      "title": "Behind the byline: a large-scale study of scientific author contributions",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1007/s10107-026-02437-y": {
+      "title": "Prophet inequalities require only a constant number of samples",
+      "journal": "Mathematical Programming",
+      "abs_journal_title": "Mathematical Programming",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1007/s10107-026-02438-x": {
+      "title": "Local linear convergence of the alternating direction method of multipliers for semidefinite programming under strict complementarity",
+      "journal": "Mathematical Programming",
+      "abs_journal_title": "Mathematical Programming",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/iere.70130": {
+      "title": "ISSUE INFORMATION",
+      "journal": "International Economic Review",
+      "abs_journal_title": "International Economic Review",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/iere.70133": {
+      "title": "A Decomposition Approach to Counterfactual Analysis in Game‐Theoretic Models",
+      "journal": "International Economic Review",
+      "abs_journal_title": "International Economic Review",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/irel.70057": {
+      "title": "Robotization and Labor‐Related Conflict: Evidence From Chinese Manufacturing Firms",
+      "journal": "Industrial Relations: A Journal of Economy and Society",
+      "abs_journal_title": "Industrial Relations",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/irel.70059": {
+      "title": "Gender Digitalization Fear Gap: The Role of Institutions, Occupational Segregation, and Skill Use in Gendered Perceptions of Job Displacement Risk",
+      "journal": "Industrial Relations: A Journal of Economy and Society",
+      "abs_journal_title": "Industrial Relations",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1080/0960085x.2026.2764307": {
+      "title": "Serenity from screens? Achieving spiritual well-being through the use of information and communication technologies",
+      "journal": "European Journal of Information Systems",
+      "abs_journal_title": "European Journal of Information Systems",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1017/s0007123426101914": {
+      "title": "Financialized Pensions, Autocratic Bank Bailouts, and Regime Stability",
+      "journal": "British Journal of Political Science",
+      "abs_journal_title": "British Journal of Political Science",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/ajps.70094": {
+      "title": "Issues, endorsements, and vote choice: A panel study of congressional primary and general elections",
+      "journal": "American Journal of Political Science",
+      "abs_journal_title": "American Journal of Political Science",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/puar.70240": {
+      "title": "How Signals of Stewardship Motivation Counter Civil Service Politicization: Evidence From Trump‐Era Federal Workforce Policies",
+      "journal": "Public Administration Review",
+      "abs_journal_title": "Public Administration Review",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1002/joom.70062": {
+      "title": "From Disruption to Operational Efficiency: The Impact of Mobile Boarding Pass Adoption on Airline On‐Time Performance",
+      "journal": "Journal of Operations Management",
+      "abs_journal_title": "Journal of Operations Management",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1177/09500170261493700": {
+      "title": "When the deck is stacked: The improbable rise and predictable fall of an enterprise union in neoliberal Chile",
+      "journal": "Work, Employment and Society",
+      "abs_journal_title": "Work, Employment and Society",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1177/00380385261497635": {
+      "title": "Rethinking escapism: Release, rehabilitation and recidivism",
+      "journal": "Sociology",
+      "abs_journal_title": "Sociology",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/risa.70440": {
+      "title": "Socio‐Technical Risk‐Informed AI‐Driven Automation Trustworthiness Evaluation: Part 2‐Methodological and Computational Framework, and Application to an AI‐Driven Automated Firewatch System in Nuclear Power Plants",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1111/risa.70443": {
+      "title": "Organizational Conversion of Risk Information Into Collective Evacuation: A Configurational‐Process Analysis of Geological Hazards",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1080/14719037.2026.2772581": {
+      "title": "Intensity matters: how telework affects mental health of government employees with long COVID",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.lrp.2026.102709": {
+      "title": "Global Decarbonization Strategies of Sunset Industries: Pathways and Future Research Agenda",
+      "journal": "Long Range Planning",
+      "abs_journal_title": "Long Range Planning",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.ejor.2026.11.028": {
+      "title": "Uncovering latent consensus in heterogeneous populations: The Mixture Linear Ordering Problem",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.ejor.2026.11.031": {
+      "title": "The value of supplier flexibility for single-sourced components in the high-tech industry",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.ejor.2026.11.034": {
+      "title": "Promoting temporal and spatial diversity in crop planning with land division: A branch-and-price approach for strip cropping systems",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.ejor.2026.11.033": {
+      "title": "Integrated sampling and scheduling decisions on unrelated parallel measurement tools for risk minimization",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
+    },
+    "10.1016/j.ejor.2026.11.032": {
+      "title": "A Logic-Based Benders Decomposition approach for general lot-sizing and scheduling problem with sequence-dependent setup costs",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03T00:22:54.957033+00:00"
     }
   },
-  "last_run": "2026-12-01T19:10:42.312341+00:00",
+  "last_run": "2026-12-03T00:22:54.957033+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-11-30",
-    "end_date": "2026-12-01"
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-03"
   }
 }
