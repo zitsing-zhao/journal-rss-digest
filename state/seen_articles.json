@@ -62621,7 +62621,2107 @@
       "link": "https://doi.org/10.1111/risa.70392",
       "published": "2026-11-24",
       "first_seen": "2026-11-30T20:45:54.616733+00:00"
+    },
+    "10.2308/tar-2026-0082": {
+      "title": "Can Enhanced Risk Information Increase Misconduct? Evidence from Mandated Enterprise Risk Assessments",
+      "journal": "Accounting Review",
+      "link": "https://doi.org/10.2308/tar-2026-0082",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1475-679x.70101": {
+      "title": "Incentive Effects of Performance Targets: Evidence from the Field",
+      "journal": "Journal of Accounting Research",
+      "link": "https://doi.org/10.1111/1475-679x.70101",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1475-679x.70100": {
+      "title": "Audit Committee Independence and Auditor‐Manager Disputes",
+      "journal": "Journal of Accounting Research",
+      "link": "https://doi.org/10.1111/1475-679x.70100",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1475-679x.70094": {
+      "title": "The Impact of the New Revenue Standard on Accruals Quality: An Analysis of ASC 606 and ASC 340‐40",
+      "journal": "Journal of Accounting Research",
+      "link": "https://doi.org/10.1111/1475-679x.70094",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20231366": {
+      "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20231366",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20240137": {
+      "title": "Difference-in-Differences with a Continuous Treatment",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20240137",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.2026notice": {
+      "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.2026notice",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20230586": {
+      "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20230586",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20240168": {
+      "title": "Investment, Emissions, and Reliability in Electricity Markets",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20240168",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20240338": {
+      "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20240338",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20250446": {
+      "title": "The Inflation Accelerator",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20250446",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20231717": {
+      "title": "Patient Costs and Physicians’ Information",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20231717",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20241283": {
+      "title": "Disentangling Exploration from Exploitation",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20241283",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20250473": {
+      "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20250473",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20240699": {
+      "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20240699",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20241072": {
+      "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20241072",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.116.12.i": {
+      "title": "Front Matter",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.116.12.i",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1257/aer.20251956": {
+      "title": "Predictably Unpredictable Inspections",
+      "journal": "American Economic Review",
+      "link": "https://doi.org/10.1257/aer.20251956",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2661": {
+      "title": "Smooth flow matching for synthesizing functional data",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2661",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2675": {
+      "title": "Joint parameter estimations for spin glasses",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2675",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/25-aos2585": {
+      "title": "Nonparametric estimation of a covariate-adjusted counterfactual treatment regimen response curve",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/25-aos2585",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2677": {
+      "title": "A random graph-based autoregressive model for networked time series",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2677",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2669": {
+      "title": "The Laplace approximation accuracy in high dimensions: A refined analysis and new skew correction",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2669",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2646": {
+      "title": "Active subsampling for measurement-constrained M-estimation of individualized thresholds with high-dimensional data",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2646",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2672": {
+      "title": "Correction note: Fréchet regression for random objects with Euclidean predictors",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2672",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2658": {
+      "title": "On importance sampling and independent Metropolis–Hastings with an unbounded weight function",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2658",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2674": {
+      "title": "Community detection for high-dimensional binary graphical models",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2674",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2670": {
+      "title": "Complexity of Markov chain Monte Carlo for generalized linear models",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2670",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2653": {
+      "title": "Nuisance function tuning and sample splitting for optimally estimating a doubly robust functional",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2653",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2678": {
+      "title": "Batch predictive inference",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2678",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2667": {
+      "title": "Asymptotic equivalence of nonparametric regression with spherical regressors and Gaussian white noise",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2667",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2682": {
+      "title": "Risk reversal for least squares estimators under nested convex constraints",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2682",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2666": {
+      "title": "Functional linear regression from sparse to dense designs: A pooling-ridge method and minimax optimality",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2666",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2668": {
+      "title": "On forest-type tree ensemble approaches to density learning under a generalized Bayesian framework",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2668",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2680": {
+      "title": "Multivariate MM-estimators with auxiliary scale for linear models with structured covariance matrices",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2680",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1214/26-aos2684": {
+      "title": "Additive Fréchet regression for random objects",
+      "journal": "Annals of Statistics",
+      "link": "https://doi.org/10.1214/26-aos2684",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1086/744712": {
+      "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
+      "journal": "Journal of Political Economy",
+      "link": "https://doi.org/10.1086/744712",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1086/745133": {
+      "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+      "journal": "Journal of Political Economy",
+      "link": "https://doi.org/10.1086/745133",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/restud/rdag134": {
+      "title": "Job Levels and Wages",
+      "journal": "Review of Economic Studies",
+      "link": "https://doi.org/10.1093/restud/rdag134",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/restud/rdag126": {
+      "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+      "journal": "Review of Economic Studies",
+      "link": "https://doi.org/10.1093/restud/rdag126",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.5465/annals.2023.0084": {
+      "title": "Boredom as a Feedback Signal: An Integrative Review and Research Agenda for Management",
+      "journal": "Academy of Management Annals",
+      "link": "https://doi.org/10.5465/annals.2023.0084",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.5465/annals.2022.0199": {
+      "title": "Navigating Vulnerability at Work: Conceptual Clarification and an Integrated Framework",
+      "journal": "Academy of Management Annals",
+      "link": "https://doi.org/10.5465/annals.2022.0199",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.5465/amj.2024.0499": {
+      "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
+      "journal": "Academy of Management Journal",
+      "link": "https://doi.org/10.5465/amj.2024.0499",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.5465/amj.2024.1521": {
+      "title": "When Practices of Care Come to Signify Harm: Meaning Inversion and the Entanglement between Means and Ends in Child Welfare Organizations",
+      "journal": "Academy of Management Journal",
+      "link": "https://doi.org/10.5465/amj.2024.1521",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01492063261495910": {
+      "title": "Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis",
+      "journal": "Journal of Management",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01492063261495910?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01492063261499657": {
+      "title": "Why Time Management Leads to Well-Being (and Performance)",
+      "journal": "Journal of Management",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01492063261499657?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70107": {
+      "title": "Higher‐Moment Risk",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70107",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70104": {
+      "title": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70104",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70105": {
+      "title": "Making Money",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70105",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70020": {
+      "title": "ANNOUNCEMENTS",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70020",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70057": {
+      "title": "AMERICAN FINANCE ASSOCIATION",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70057",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jofi.70056": {
+      "title": "ISSUE INFORMATION",
+      "journal": "Journal of Finance",
+      "link": "https://doi.org/10.1111/jofi.70056",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1016/j.jfineco.2026.104414": {
+      "title": "Corporate bond flipping",
+      "journal": "Journal of Financial Economics",
+      "link": "https://doi.org/10.1016/j.jfineco.2026.104414",
+      "published": "2027-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1016/j.jfineco.2026.104413": {
+      "title": "FinTech lending to borrowers with no credit history",
+      "journal": "Journal of Financial Economics",
+      "link": "https://doi.org/10.1016/j.jfineco.2026.104413",
+      "published": "2027-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1016/j.jfineco.2026.104416": {
+      "title": "Market power in small business lending: A two-dimensional bunching approach",
+      "journal": "Journal of Financial Economics",
+      "link": "https://doi.org/10.1016/j.jfineco.2026.104416",
+      "published": "2027-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rfs/hhag103": {
+      "title": "The Development of Domestic Bond Markets",
+      "journal": "Review of Financial Studies",
+      "link": "https://doi.org/10.1093/rfs/hhag103",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1748-8583.70084": {
+      "title": "Getting the Measure of Socio‐Economic Background in Organizations",
+      "journal": "Human Resource Management Journal (UK)",
+      "link": "https://doi.org/10.1111/1748-8583.70084",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1748-8583.70072": {
+      "title": "Labor Unions, Family‐Friendly Practices, and Parenting Stress During the Covid‐19 Pandemic: A Moderated Mediation Approach",
+      "journal": "Human Resource Management Journal (UK)",
+      "link": "https://doi.org/10.1111/1748-8583.70072",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.5465/amle.2025.0588": {
+      "title": "Writing against AI: Reconnecting with the Practice of Human Reading-Writing",
+      "journal": "Academy of Management Learning and Education",
+      "link": "https://doi.org/10.5465/amle.2025.0588",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/jcpy.70051": {
+      "title": "Time will tell: An argument and roadmap for longitudinal consumer research",
+      "journal": "Journal of Consumer Psychology",
+      "link": "https://doi.org/10.1002/jcpy.70051",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/jcpy.70045": {
+      "title": "How does humor affect the consumer‐brand relationship lifecycle?",
+      "journal": "Journal of Consumer Psychology",
+      "link": "https://doi.org/10.1002/jcpy.70045",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/jcr/ucag044": {
+      "title": "Stewards of Sacrifice: Transforming the Meanings of Bad Death",
+      "journal": "Journal of Consumer Research",
+      "link": "https://doi.org/10.1093/jcr/ucag044",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00222437261516482": {
+      "title": "EXPRESS: More than Matchmakers: How Do Influencer Management Systems Affect Content?",
+      "journal": "Journal of Marketing Research",
+      "link": "https://doi.org/10.1177/00222437261516482",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/joom.70062": {
+      "title": "From Disruption to Operational Efficiency: The Impact of Mobile Boarding Pass Adoption on Airline On‐Time Performance",
+      "journal": "Journal of Operations Management",
+      "link": "https://doi.org/10.1002/joom.70062",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.07984": {
+      "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.07984",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.06088": {
+      "title": "Capturing Firm Economic Events",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.06088",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2025.02917": {
+      "title": "Understanding Negative Risk-Return Trade-Offs",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2025.02917",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2025.02581": {
+      "title": "Central Bank Digital Currency and Banking Choices",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2025.02581",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.07404": {
+      "title": "Invitation to Search or Purchase? Optimal Multiattribute Advertising",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.07404",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.04262": {
+      "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.04262",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2026.eb.v72n12": {
+      "title": "Editorial Board",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2026.eb.v72n12",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.08816": {
+      "title": "Strategic Uncertainty and Probabilistic Sophistication",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.08816",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.00980": {
+      "title": "Investing in Growth Stocks: Bimodal Payoff Distribution and Expected Returns",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.00980",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.00475": {
+      "title": "Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.00475",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.04308": {
+      "title": "Distributionally Robust Group Testing with Correlation Information",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.04308",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.04003": {
+      "title": "A Meta-Analysis of Quasi-Hyperbolic Discounting",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.04003",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.00885": {
+      "title": "From Black to Gray: Improving Access to Antimalarial Drugs in the Presence of Deceptive Counterfeits",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.00885",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.08287": {
+      "title": "Collaboration, Workplace Practice Adoption, and Performance: Evidence from a Field Experiment",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.08287",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.04608": {
+      "title": "Investing in Lending Technology: IT Spending in Banking",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.04608",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.04324": {
+      "title": "Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.04324",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2023.00163": {
+      "title": "The Value of Logistic Flexibility in E-commerce",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2023.00163",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.05423": {
+      "title": "Third-Party Quality Certification in the Market for Financial Advice",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.05423",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.07027": {
+      "title": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.07027",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.06510": {
+      "title": "The Trillion Dollar Bonus of Private Capital Fund Managers",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.06510",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2021.00430": {
+      "title": "Labor Market Outcomes of Restatements for Corporate Accountants",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2021.00430",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.06126": {
+      "title": "Choosing Scenarios to Estimate Resilience and Stress Test Financial Institutions",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.06126",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2020.01979": {
+      "title": "Government Debt Maturity and Term Structure of Credit Spreads",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2020.01979",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2024.05040": {
+      "title": "Product Variety and Asset Pricing",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2024.05040",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/mnsc.2025.03138": {
+      "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+      "journal": "Management Science",
+      "link": "https://doi.org/10.1287/mnsc.2025.03138",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/opre.2024.1240": {
+      "title": "Controlling Tail Risk In Online Ski-Rental",
+      "journal": "Operations Research",
+      "link": "https://doi.org/10.1287/opre.2024.1240",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1287/opre.2024.1192": {
+      "title": "Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs",
+      "journal": "Operations Research",
+      "link": "https://doi.org/10.1287/opre.2024.1192",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09567976261495567": {
+      "title": "Surprise Resets the Mind: An Adaptive Online Reset in Working Memory Selection",
+      "journal": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261495567?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09567976261498023": {
+      "title": "Movies’ Content Features Predict the Personalities of Their Fans",
+      "journal": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261498023?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09567976261496284": {
+      "title": "Evaluating the Ecological Validity and Mechanism of a Generative Model-Based Decomposition of Affective Variability",
+      "journal": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261496284?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09567976261490829": {
+      "title": "The Gambler’s Fallacy Fallacy Fallacy (Commentary on Xiang et al., 2025)",
+      "journal": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261490829?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09567976261505374": {
+      "title": "Commentary: Abortion Attitudes and Laws Are About Gender Beliefs and Gender Inequality",
+      "journal": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261505374?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001460.supp": {
+      "title": "Supplemental Material for Affirmation or Categorization? Heterogeneous Effects of Multiculturalism on Racial Minorities’ Experiences of Identity Threat and Organizational Interest",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001460.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001444": {
+      "title": "When self-lovers love others: The impacts of narcissistic leaders’ empathetic behavior on follower attributions, task performance, and leader effectiveness.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001444",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001454.supp": {
+      "title": "Supplemental Material for Optimizing Forced-Choice Measurement: An Empirical Study on the Impact of Block Size and Response Format",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001454.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001447.supp": {
+      "title": "Supplemental Material for Uniquely Self-Absorbed: Examining the Nature and Consequences of Profiles of Employee Narcissism",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001447.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001443": {
+      "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001443",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001435": {
+      "title": "Blessing in disguise: Membership change and human capital resource utilization.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001435",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001456": {
+      "title": "Exploring the asymmetric reciprocal relationship between job attitudes and performance: A 50-year continuous time meta-analysis of panel studies.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001456",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001450.supp": {
+      "title": "Supplemental Material for Brittle Cohesion: When the Retention Benefits of Relationship-Oriented Human Resource Practices Become Fragile Under Compositional Disruption",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001450.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001448": {
+      "title": "Continuous-time mega-analyses of short-term reciprocal relationships between job stressors and affect.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001448",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001437": {
+      "title": "Revisiting the assumption of a self-regulatory loop: A cross-lagged study of the relationship between role ambiguity and feedback seeking.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001437",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001449": {
+      "title": "Known by the company you don't keep: An integrated review of disidentification within organizational contexts.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001449",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/apl0001442": {
+      "title": "A meta-analysis of three decades of construct measurement research on situational judgment tests: Toward a balance between construct clarity and predictive power.",
+      "journal": "Journal of Applied Psychology",
+      "link": "https://doi.org/10.1037/apl0001442",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/peps.70050": {
+      "title": "Motivational Antecedents of Counterproductive Work Behavior: An Organizing Framework for Hostile and Instrumental Motives",
+      "journal": "Personnel Psychology",
+      "link": "https://doi.org/10.1111/peps.70050",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70241": {
+      "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70241",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70243": {
+      "title": "Public Administration Education Landscape in Pakistan",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70243",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70238": {
+      "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70238",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70235": {
+      "title": "(I Can Get More) Satisfaction: How Sector Switchers' Work and Income Satisfaction Evolve Over Time",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70235",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70240": {
+      "title": "How Signals of Stewardship Motivation Counter Civil Service Politicization: Evidence From Trump‐Era Federal Workforce Policies",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70240",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/puar.70244": {
+      "title": "Cumulative Physiological Stress Exposure and Public Service Motivation: Evidence From Hair Cortisol Concentrations",
+      "journal": "Public Administration Review",
+      "link": "https://doi.org/10.1111/puar.70244",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1086/745205": {
+      "title": "The Fragility of Bridging Ties: Evidence from Refugee Sponsorship",
+      "journal": "American Journal of Sociology",
+      "link": "https://doi.org/10.1086/745205",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/smj.70145": {
+      "title": "If you build it, they will come: How clinical trial platforms shape African science",
+      "journal": "Strategic Management Journal",
+      "link": "https://doi.org/10.1002/smj.70145",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/smj.70146": {
+      "title": "The image makers: Demand‐led standardization for ecosystem alignment and innovation",
+      "journal": "Strategic Management Journal",
+      "link": "https://doi.org/10.1002/smj.70146",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10422587261500353": {
+      "title": "Hybrid Entrepreneurship, Gender, and Sexual Orientation: A Replication and Extension of Folta et al. (2010)",
+      "journal": "Entrepreneurship Theory and Practice",
+      "link": "https://doi.org/10.1177/10422587261500353",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1911-3846.70103": {
+      "title": "Private Merger Negotiations and Contemporaneous Tax Legislation",
+      "journal": "Contemporary Accounting Research",
+      "link": "https://doi.org/10.1111/1911-3846.70103",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1911-3846.70100": {
+      "title": "Financial YouTube Channels and the Capital Markets",
+      "journal": "Contemporary Accounting Research",
+      "link": "https://doi.org/10.1111/1911-3846.70100",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1911-3846.70105": {
+      "title": "Disclosure Uniqueness and Analyst Participation: Evidence From Earnings Conference Calls",
+      "journal": "Contemporary Accounting Research",
+      "link": "https://doi.org/10.1111/1911-3846.70105",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s11142-026-09997-6": {
+      "title": "Determinants and career consequences of early audit partner rotations",
+      "journal": "Review of Accounting Studies",
+      "link": "https://doi.org/10.1007/s11142-026-09997-6",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s11142-026-09995-8": {
+      "title": "Crowd-sourced investment research and corporate innovation strategy",
+      "journal": "Review of Accounting Studies",
+      "link": "https://doi.org/10.1007/s11142-026-09995-8",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/biomet/asag081": {
+      "title": "An exact distribution-free test for means of nonnegative random variables",
+      "journal": "Biometrika",
+      "link": "https://doi.org/10.1093/biomet/asag081",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/biomet/asag079": {
+      "title": "Robust Regression for Spherical Data in an Extrinsic Semiparametric Framework",
+      "journal": "Biometrika",
+      "link": "https://doi.org/10.1093/biomet/asag079",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/biomet/asag080": {
+      "title": "Sub-Cauchy Sampling: Escaping the Dark Side of the Moon",
+      "journal": "Biometrika",
+      "link": "https://doi.org/10.1093/biomet/asag080",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ej/ueag153": {
+      "title": "Anatomy of Countercyclical Price-Change Dispersion: HANK meets Non-homothetic Demand",
+      "journal": "Economic Journal",
+      "link": "https://doi.org/10.1093/ej/ueag153",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ej/ueag151": {
+      "title": "Getting Rich in China: an Empirical and Structural Investigation of Wealth Mobility",
+      "journal": "Economic Journal",
+      "link": "https://doi.org/10.1093/ej/ueag151",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/iere.70134": {
+      "title": "Structural Models for Policy‐Making: Coping With Parametric Uncertainty",
+      "journal": "International Economic Review",
+      "link": "https://doi.org/10.1111/iere.70134",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/iere.70132": {
+      "title": "Endogenously (Non‐)Ricardian Beliefs",
+      "journal": "International Economic Review",
+      "link": "https://doi.org/10.1111/iere.70132",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/iere.70133": {
+      "title": "A Decomposition Approach to Counterfactual Analysis in Game‐Theoretic Models",
+      "journal": "International Economic Review",
+      "link": "https://doi.org/10.1111/iere.70133",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/iere.70130": {
+      "title": "ISSUE INFORMATION",
+      "journal": "International Economic Review",
+      "link": "https://doi.org/10.1111/iere.70130",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/07350015.2026.2766435": {
+      "title": "Option-Implied Risk Premia and Cryptocurrency Market Regimes",
+      "journal": "Journal of Business and Economic Statistics",
+      "link": "https://doi.org/10.1080/07350015.2026.2766435",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/07350015.2026.2770659": {
+      "title": "Simultaneous inference on mean difference for large-scale functional data under weak constraints",
+      "journal": "Journal of Business and Economic Statistics",
+      "link": "https://doi.org/10.1080/07350015.2026.2770659",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2770186": {
+      "title": "Modeling the Golden Health Index",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2770186",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2766610": {
+      "title": "Semiparametric Inference for Covariate-Adaptive Randomization without Ad-hoc Discretization",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2766610",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2773775": {
+      "title": "Bayesian joint factor analysis and clustering in spatial transcriptomics",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2773775",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2764376": {
+      "title": "Projective Kernel Two-Sample Test in High Dimensions",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2764376",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2701435": {
+      "title": "Testing High-Dimensional Spatial Sign Covariance Matrices based on the Eigenvector Empirical Spectral Distribution",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2701435",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2767166": {
+      "title": "Federated PCA and Estimation for Spiked Covariance Matrices: Optimal Rates and Efficient Algorithm",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2767166",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2773773": {
+      "title": "Consistent Selection of the Number of Groups in Panel Models via Cross-Validation",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2773773",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2767170": {
+      "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2767170",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2766214": {
+      "title": "How should we aggregate ratings? Accounting for personal rating scales via Wasserstein barycenters",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2766214",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2773774": {
+      "title": "Deep Transfer Learning: Model Framework and Error Analysis",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2773774",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2763832": {
+      "title": "TabPFN: One Model to Rule Them All?",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2763832",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2760590": {
+      "title": "Debiased Estimating Equation Method for Robust and Efficient Mendelian Randomization Using a Large Number of Correlated Weak and Invalid Instruments",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2760590",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2771550": {
+      "title": "Flexible Selective Inference with Flow-based Transport Maps",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2771550",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2767165": {
+      "title": "Causal Inference in Biomedical Imaging via Functional Linear Structural Equation Models",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2767165",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2759804": {
+      "title": "UKB-KG: Knowledge Graph for Integrating and Enhancing Biomedical Insights from the UK Biobank",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2759804",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/01621459.2026.2767107": {
+      "title": "Free-support Wasserstein Resampling in Sequential Monte Carlo",
+      "journal": "Journal of the American Statistical Association",
+      "link": "https://doi.org/10.1080/01621459.2026.2767107",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/jrsssb/qkag151": {
+      "title": "A new method for multinomial inference using Dempster–Shafer theory",
+      "journal": "Journal of the Royal Statistical Society. Series B: Statistical Methodology",
+      "link": "https://doi.org/10.1093/jrsssb/qkag151",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/jrsssb/qkag150": {
+      "title": "Rotated mean-field variational inference and iterative Gaussianization",
+      "journal": "Journal of the Royal Statistical Society. Series B: Statistical Methodology",
+      "link": "https://doi.org/10.1093/jrsssb/qkag150",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/jrsssb/qkag149": {
+      "title": "A latent semiparametric mixture model for robust heterogeneity learning in high dimensions",
+      "journal": "Journal of the Royal Statistical Society. Series B: Statistical Methodology",
+      "link": "https://doi.org/10.1093/jrsssb/qkag149",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/sej.70074": {
+      "title": "Navigating crisis and selective incivility: Ethnic minority business bricolage and relational trust over time",
+      "journal": "Strategic Entrepreneurship Journal",
+      "link": "https://doi.org/10.1002/sej.70074",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1467-8551.70135": {
+      "title": "How Does Holding Excess Cash Impact Stock Price Crash Risk?",
+      "journal": "British Journal of Management",
+      "link": "https://doi.org/10.1111/1467-8551.70135",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/1467-8551.70133": {
+      "title": "Reorienting Management Education Towards Sustainable Futures: Glitching for Epistemic Change",
+      "journal": "British Journal of Management",
+      "link": "https://doi.org/10.1111/1467-8551.70133",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/joms.70193": {
+      "title": "From Pendulum Swings to a Many‐Valued Logic in Leadership",
+      "journal": "Journal of Management Studies",
+      "link": "https://doi.org/10.1111/joms.70193",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/joms.70197": {
+      "title": "Relative Speed of Multidimensional Pro‐Market Reforms and Firm Performance in Emerging Economies",
+      "journal": "Journal of Management Studies",
+      "link": "https://doi.org/10.1111/joms.70197",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/joms.70198": {
+      "title": "Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda",
+      "journal": "Journal of Management Studies",
+      "link": "https://doi.org/10.1111/joms.70198",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/joms.70195": {
+      "title": "What Does it Take to Advance Engaged Scholarship? Rigour, Deliberation, or Relationality?",
+      "journal": "Journal of Management Studies",
+      "link": "https://doi.org/10.1111/joms.70195",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1017/s0022109026103597": {
+      "title": "Corporate Bond Momentum Revisited",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "link": "https://doi.org/10.1017/s0022109026103597",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jmcb.70114": {
+      "title": "Not All ECB Meetings Are Created Equal: Intra and Extra Muros Decisions",
+      "journal": "Journal of Money, Credit and Banking",
+      "link": "https://doi.org/10.1111/jmcb.70114",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jmcb.70100": {
+      "title": "Issue Information",
+      "journal": "Journal of Money, Credit and Banking",
+      "link": "https://doi.org/10.1111/jmcb.70100",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jmcb.70101": {
+      "title": "Issue Information",
+      "journal": "Journal of Money, Credit and Banking",
+      "link": "https://doi.org/10.1111/jmcb.70101",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae042": {
+      "title": "Corporate governance, meritocracy, and careers",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae042",
+      "published": "2024-11-20",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae041": {
+      "title": "Supervisory cooperation and regulatory arbitrage",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae041",
+      "published": "2024-11-14",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae040": {
+      "title": "Liquidity and the strategic value of information",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae040",
+      "published": "2024-10-22",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae039": {
+      "title": "Margin constraints and asset prices",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae039",
+      "published": "2024-10-10",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae037": {
+      "title": "It’s not (only) personal, it’s business: personal bankruptcy exemptions and business credit",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae037",
+      "published": "2024-10-10",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae038": {
+      "title": "Empirical determinants of momentum: a perspective using international data",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae038",
+      "published": "2024-09-24",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae035": {
+      "title": "Credit ratings: strategic issuer disclosure and optimal screening",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae035",
+      "published": "2024-09-17",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae036": {
+      "title": "Large orders in small markets: execution with endogenous liquidity supply",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae036",
+      "published": "2024-09-17",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae028": {
+      "title": "On the valuation skills of corporate bond mutual funds",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae028",
+      "published": "2024-09-13",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae034": {
+      "title": "Tradable Risk Factors for Institutional and Retail Investors",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae034",
+      "published": "2024-09-11",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/rof/rfae031": {
+      "title": "Trust and delegated investing: a Money Doctors experiment",
+      "journal": "Review of Finance",
+      "link": "https://doi.org/10.1093/rof/rfae031",
+      "published": "2024-09-10",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/bjir.70086": {
+      "title": "When Different Voices Come Together: A Person‐Centred Approach to Employee Voice",
+      "journal": "British Journal of Industrial Relations",
+      "link": "https://doi.org/10.1111/bjir.70086",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/hrm.70113": {
+      "title": "Beyond One‐Size‐Fits‐All: A Configural Approach to Quiet Quitting in Organizations",
+      "journal": "Human Resource Management (USA)",
+      "link": "https://doi.org/10.1002/hrm.70113",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/hrm.70108": {
+      "title": "Job Crafting, Disability, and HRM Co‐Creation: An Integrative Review",
+      "journal": "Human Resource Management (USA)",
+      "link": "https://doi.org/10.1002/hrm.70108",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/irel.70057": {
+      "title": "Robotization and Labor‐Related Conflict: Evidence From Chinese Manufacturing Firms",
+      "journal": "Industrial Relations",
+      "link": "https://doi.org/10.1111/irel.70057",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/irel.70059": {
+      "title": "Gender Digitalization Fear Gap: The Role of Institutions, Occupational Segregation, and Skill Use in Gendered Perceptions of Job Displacement Risk",
+      "journal": "Industrial Relations",
+      "link": "https://doi.org/10.1111/irel.70059",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09500170261469828": {
+      "title": "From a distance: How the social organisation of labour conditions personal attachment to work",
+      "journal": "Work, Employment and Society",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09500170261469828?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09500170261496256": {
+      "title": "On the front line: An appraisal and an invitation",
+      "journal": "Work, Employment and Society",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09500170261496256?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09500170261497981": {
+      "title": "Desired and undesired identities: A study of Irish peacekeepers",
+      "journal": "Work, Employment and Society",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09500170261497981?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09500170261492924": {
+      "title": "The practical logic of professional aspiration among young Chinese actors",
+      "journal": "Work, Employment and Society",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09500170261492924?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09500170261493700": {
+      "title": "When the deck is stacked: The improbable rise and predictable fall of an enterprise union in neoliberal Chile",
+      "journal": "Work, Employment and Society",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09500170261493700?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/0960085x.2026.2764307": {
+      "title": "Serenity from screens? Achieving spiritual well-being through the use of information and communication technologies",
+      "journal": "European Journal of Information Systems",
+      "link": "https://doi.org/10.1080/0960085x.2026.2764307",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/0960085x.2026.2764839": {
+      "title": "Using poster ratings to enhance plausibility evaluations of rumours on social media",
+      "journal": "European Journal of Information Systems",
+      "link": "https://doi.org/10.1080/0960085x.2026.2764839",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/isj.70072": {
+      "title": "The Psychology of AI Adoption at Work: From Resistance to Results By GlebTsipursky, Washington, DC: Georgetown University Press, 2026. 280 pp. ISBN : 978‐1‐64‐712749‐7 £24.00, Hardcover",
+      "journal": "Information Systems Journal",
+      "link": "https://doi.org/10.1111/isj.70072",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/02683962261513373": {
+      "title": "From data to intelligence: 40 years of the Journal of Information Technology (JIT)",
+      "journal": "Journal of Information Technology",
+      "link": "https://doi.org/10.1177/02683962261513373",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jpim.70064": {
+      "title": "Innovation Management for a Circular Economy—Current Discourse and Future Research Avenues",
+      "journal": "Journal of Product Innovation Management",
+      "link": "https://doi.org/10.1111/jpim.70064",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/jscm.70037": {
+      "title": "Making a Theoretical Contribution to Supply Chain Management Research: A Practical Guide",
+      "journal": "Journal of Supply Chain Management",
+      "link": "https://doi.org/10.1111/jscm.70037",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10591478261516195": {
+      "title": "EXPRESS: How Operational Updates Shape Emotional and Behavioral Responses during Disasters",
+      "journal": "Production and Operations Management",
+      "link": "https://doi.org/10.1177/10591478261516195",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10591478261516203": {
+      "title": "EXPRESS: Operations Management Models for Alleviating Farmer Poverty: Economic and Technological Interventions",
+      "journal": "Production and Operations Management",
+      "link": "https://doi.org/10.1177/10591478261516203",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10591478261515494": {
+      "title": "EXPRESS: Pure Exploration for Multiproduct Pricing with Approximate Demand Models",
+      "journal": "Production and Operations Management",
+      "link": "https://doi.org/10.1177/10591478261515494",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10591478261515527": {
+      "title": "EXPRESS: The Rise of Cross-Asset Supply Chain Linkages: Do Stock Investors Care about Global Commodity Risk?",
+      "journal": "Production and Operations Management",
+      "link": "https://doi.org/10.1177/10591478261515527",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10591478261515530": {
+      "title": "EXPRESS: A Network Approach to Scope 3 Emissions",
+      "journal": "Production and Operations Management",
+      "link": "https://doi.org/10.1177/10591478261515530",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3639252": {
+      "title": "Memetic Search for Green Vehicle Routing Problem With Private Capacitated Refueling Stations",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3639252",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3751010": {
+      "title": "IEEE Computational Intelligence Society Information",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3751010",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3650792": {
+      "title": "Evolutionary Optimization of Physics-Informed Neural Networks: Advancing Generalizability by the Baldwin Effect",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3650792",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3650926": {
+      "title": "Multipopulation Co-Evolutionary Generative Adversarial Network Architecture Search for Zero-Shot Learning",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3650926",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3673109": {
+      "title": "A Fast Dominance Move Calculation Using Mixed-Integer Programming for Many-Objective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3673109",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3639127": {
+      "title": "Binary-to-Decimal Encoding-Based Performance Predictor for Evolutionary Graph Fusion Architecture Search and Applications to Medical Data",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3639127",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3626334": {
+      "title": "Surrogate-Assisted Efficient Grouping Evolutionary Search for Expensive Large-Scale Multiobjective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3626334",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3659517": {
+      "title": "A Learning-Assisted Tri-Network-Based Parameter Control Framework: From Small-Scale to Large-Scale Global Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3659517",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3649317": {
+      "title": "Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3649317",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3624132": {
+      "title": "Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3624132",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3648712": {
+      "title": "Multiobjective Kernel Ridge Regression-Assisted Subproblem Co-Optimization for Expensive Multiobjective Binary Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3648712",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3659883": {
+      "title": "Diffusion Learning-Guided Evolution for Large- Scale Dynamic Multiobjective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3659883",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3628559": {
+      "title": "A Variable Granularity Grouping Evolutionary Algorithm for Large-Scale Many-Objective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3628559",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3597966": {
+      "title": "Multi-Label Black-Box Attacks via Evolutionary Structured Many-Objective Adversarial Perturbations",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3597966",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3645645": {
+      "title": "A Universal Framework for Automatically Generating Single- and Multi-Objective Evolutionary Algorithms",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3645645",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3751014": {
+      "title": "Table of Contents",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3751014",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3751008": {
+      "title": "IEEE Transactions on Evolutionary Computation Information for Authors",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3751008",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3624153": {
+      "title": "Evolutionary Heterogeneous Multitasking for Quality Diversity Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3624153",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3645088": {
+      "title": "Multispace Dimensionality Reduction Based on Extreme Learning Machine-Assisted Autoencoder for High-Dimensional Expensive Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3645088",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3624059": {
+      "title": "An Evolutionary Framework for Multiobjective Neural Architecture Search",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3624059",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3646736": {
+      "title": "EvoREP: Evolving Reliable Ensemble of Proxies for Zero-Shot Neural Architecture Search",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3646736",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3594677": {
+      "title": "Multitask Semantic Genetic Programming With Reinforcement Learning for Multioutput Symbolic Regression",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3594677",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3635778": {
+      "title": "Learning-Based Surrogate-Assisted Modeling Strategy Selection for Expensive Constrained Multiobjective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3635778",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3659703": {
+      "title": "Epistatic Gene Interactions in the Evolution of Robots",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3659703",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3751012": {
+      "title": "IEEE Transactions on Evolutionary Computation Publication Information",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3751012",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3656388": {
+      "title": "OPT-VAE: A Variational Autoencoder-Based Estimation of Distribution Algorithm for Continuous Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3656388",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3636580": {
+      "title": "Few for Many: Toward Efficient and Flexible Many-Objective Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3636580",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3644480": {
+      "title": "Multitask Surrogate-Assisted Search With Bayesian Competitive Knowledge Transfer for Expensive Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3644480",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2026.3654771": {
+      "title": "Directed Morphological Evolution for Fast Robot Structure Optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2026.3654771",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1109/tevc.2025.3638467": {
+      "title": "Bidirectional Coevolution for Multimodal Multiobjective Optimization With Local Pareto Sets",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "link": "https://doi.org/10.1109/tevc.2025.3638467",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02432-3": {
+      "title": "Provably convergent stochastic fixed-point algorithm for free-support Wasserstein barycenter of continuous non-parametric measures",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02432-3",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02445-y": {
+      "title": "Maximal monotonicity of piecewise polyhedral mappings",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02445-y",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02437-y": {
+      "title": "Prophet inequalities require only a constant number of samples",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02437-y",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02438-x": {
+      "title": "Local linear convergence of the alternating direction method of multipliers for semidefinite programming under strict complementarity",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02438-x",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02427-0": {
+      "title": "Primal-dual algorithm for contextual stochastic combinatorial optimization",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02427-0",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02410-9": {
+      "title": "On local search in bilevel mixed-integer linear programming",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02410-9",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02426-1": {
+      "title": "Valid cuts for the design of potential-based flow networks",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02426-1",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02440-3": {
+      "title": "The relaxation complexity of the standard simplex is logarithmic",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02440-3",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02436-z": {
+      "title": "Residual prophet inequalities",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02436-z",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1007/s10107-026-02434-1": {
+      "title": "A formulation for power flow interdiction with bounded big-M values",
+      "journal": "Mathematical Programming",
+      "link": "https://doi.org/10.1007/s10107-026-02434-1",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261499886": {
+      "title": "When meaningful work becomes inaccessible: Disability, ableism and passive agency",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261499886?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261504290": {
+      "title": "Organizing critique at critical organizations: Digital transmediality and critical positionality",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261504290?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261500257": {
+      "title": "Appropriating managerial identity regulation through collective tactics: The case of environmental insider activism",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261500257?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261500376": {
+      "title": "The unconscious relational binds of identity regulation: Social defenses and structuring fantasies",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261500376?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261506540": {
+      "title": "Interaction zones theory: How social proximity emerges and shapes thriving at work",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261506540?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261500001": {
+      "title": "Inclusion at the periphery? On the targeted lacunae of neoliberal business schools and the epistemic anchoring of “Included” marginalized knowers",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261500001?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261497256": {
+      "title": "Sharing unpleasant work events increases marital satisfaction? An examination of the effects of sharing work events with the spouse at home",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261497256?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/00187267261508432": {
+      "title": "Composite justification and the organisational legitimation of data science",
+      "journal": "Human Relations",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/00187267261508432?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261488553": {
+      "title": "Seeing Like a Platform: Netflix and the Reorganizing of Markets for Audiovisual Production and Consumption",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261488553?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261488623": {
+      "title": "Assessing the Suitability of Digital Data for Qualitative Research",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261488623?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261488615": {
+      "title": "Scaffolded Unlearning: Organizing the Reduction of Internalized Stigma",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261488615?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261488599": {
+      "title": "The Neoliberal University, Academic Capitalism and the Financialization of Higher Education: The Case of Brazil",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261488599?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261499491": {
+      "title": "Organization and the Signature of Power",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261499491?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261483588": {
+      "title": "The Lost Futures of Gender Diversity in STEM: Developing a Diffractive Methodology to Study Acts of Disappearance",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261483588?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261488634": {
+      "title": "Something Worth Doing Otherwise: Reframing Method as Living Practice in Qualitative Research",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261488634?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/01708406261499510": {
+      "title": "Local Faces of Global Employment Practices: Media Discourses on Uberization of Labour and Institutional Adaptation",
+      "journal": "Organization Studies",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01708406261499510?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10944281261491765": {
+      "title": "Do Organizational Researchers Report Their Priors? Reporting Guidelines for Bayesian Methods",
+      "journal": "Organizational Research Methods",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/10944281261491765?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/10944281261491767": {
+      "title": "Small N, High Stakes: Simulating Adverse Impact With Bayesian Logistic Regression Analysis and Permutation Tests",
+      "journal": "Organizational Research Methods",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/10944281261491767?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09637214261482051": {
+      "title": "Recasting Psychopathology Mechanisms as Traits",
+      "journal": "Current Directions in Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09637214261482051?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1177/09637214261501974": {
+      "title": "Advancements in Understanding the Brain Mechanisms of Interpersonal Perception in Real-World Social Groups",
+      "journal": "Current Directions in Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09637214261501974?ai=2b4&mi=ehikzz&af=R",
+      "published": "",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/xge0002031": {
+      "title": "Emotional modulation of conflict inhibition: Conscious and subliminal effects in autistic traits.",
+      "journal": "Journal of Experimental Psychology: General",
+      "link": "https://doi.org/10.1037/xge0002031",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/xge0002033": {
+      "title": "Causality and active engagement shape memory for a real-life dynamic social experience.",
+      "journal": "Journal of Experimental Psychology: General",
+      "link": "https://doi.org/10.1037/xge0002033",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/xge0002030": {
+      "title": "How do adults react to varying degrees of gender atypicality in adolescents? The roles of target gender and how atypicality is defined.",
+      "journal": "Journal of Experimental Psychology: General",
+      "link": "https://doi.org/10.1037/xge0002030",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspp0000628.supp": {
+      "title": "Supplemental Material for Reciprocal Effects Between Loneliness and Self-Esteem Across Time",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspp0000628.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspi0000542.supp": {
+      "title": "Supplemental Material for Selfish Sharing: The Effect of Social Comparison on Sharing Behavior",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspi0000542.supp",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspi0000539.supp": {
+      "title": "Supplemental Material for Ducks Out of Water? The Fit Between Personal Political Ideology and Community Realities Regulates Vulnerability to Social Risk",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspi0000539.supp",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspi0000534": {
+      "title": "How subjective power and gender-based structural power inequalities shape women’s sexual experiences and pleasure.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspi0000534",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspa0000502": {
+      "title": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspa0000502",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspp0000622": {
+      "title": "Of break-ups and new beginnings: Subjective event perceptions in adult attachment dynamics during relationship transitions.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspp0000622",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspp0000624.supp": {
+      "title": "Supplemental Material for Age-Graded and Retirement-Related Interest Development in Later Adulthood",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspp0000624.supp",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspa0000504": {
+      "title": "Sharing experiences that involve proximal versus distal senses: Implications for social closeness.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspa0000504",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspp0000625": {
+      "title": "Stability and change of social and emotional loneliness across the lifespan: Evidence from two large-scale longitudinal studies.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspp0000625",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspa0000498": {
+      "title": "“But what about my free speech?” Free speech appeals reduce accountability for bias.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspa0000498",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspa0000496": {
+      "title": "Causal coherence: Structural dynamics of belief and attitude in moral trade-offs.",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspa0000496",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/pspi0000540": {
+      "title": "Correction to “A silent emergence of culture: The social tuning effect” by Shteynberg (2010).",
+      "journal": "Journal of Personality and Social Psychology",
+      "link": "https://doi.org/10.1037/pspi0000540",
+      "published": "2026-12",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/bul0000538": {
+      "title": "When power tempers risk-taking: A meta-analytic review on the moderating role of diverse pathways to other-orientation.",
+      "journal": "Psychological Bulletin",
+      "link": "https://doi.org/10.1037/bul0000538",
+      "published": "2026-11",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/bul0000543": {
+      "title": "Decoding speech modulation across registers: A Bayesian network meta-analysis of acoustic patterns in infant-, foreigner-, and pet-directed speech.",
+      "journal": "Psychological Bulletin",
+      "link": "https://doi.org/10.1037/bul0000543",
+      "published": "2026-11",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/bul0000539": {
+      "title": "Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: A qualitative and meta-analytic review.",
+      "journal": "Psychological Bulletin",
+      "link": "https://doi.org/10.1037/bul0000539",
+      "published": "2026-11",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/bul0000536": {
+      "title": "On the crucial role of community support for transparent research syntheses.",
+      "journal": "Psychological Bulletin",
+      "link": "https://doi.org/10.1037/bul0000536",
+      "published": "2026-11",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1037/rev0000655": {
+      "title": "A checklist of scientific rigor for evaluating psychological hypotheses around the world.",
+      "journal": "Psychological Review",
+      "link": "https://doi.org/10.1037/rev0000655",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/joop.70175": {
+      "title": "When challenges collide: How the co‐occurrence of time pressure and competitive climate yields differential effects across timescales",
+      "journal": "Journal of Occupational and Organizational Psychology",
+      "link": "https://doi.org/10.1111/joop.70175",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/gove.70167": {
+      "title": "State Capture in Latin America: A New Measurement Proposal and Evidence (2012–2024)",
+      "journal": "Governance",
+      "link": "https://doi.org/10.1111/gove.70167",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/padm.70101": {
+      "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+      "journal": "Public Administration",
+      "link": "https://doi.org/10.1111/padm.70101",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/14719037.2026.2772903": {
+      "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+      "journal": "Public Management Review",
+      "link": "https://doi.org/10.1080/14719037.2026.2772903",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/14719037.2026.2773097": {
+      "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality",
+      "journal": "Public Management Review",
+      "link": "https://doi.org/10.1080/14719037.2026.2773097",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/14719037.2026.2770140": {
+      "title": "Does accountability matter in collaborative governance and how? Insights from a necessary condition analysis and generalized analytic induction",
+      "journal": "Public Management Review",
+      "link": "https://doi.org/10.1080/14719037.2026.2770140",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/14719037.2026.2772581": {
+      "title": "Intensity matters: how telework affects mental health of government employees with long COVID",
+      "journal": "Public Management Review",
+      "link": "https://doi.org/10.1080/14719037.2026.2772581",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/00130095.2026.2756435": {
+      "title": "Economic Geography in China: Historic Threads, National Imprints, and Global Engagement",
+      "journal": "Economic Geography",
+      "link": "https://doi.org/10.1080/00130095.2026.2756435",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1080/00130095.2026.2766141": {
+      "title": "The Gritty Door: Hustling the Asset Economy from Below",
+      "journal": "Economic Geography",
+      "link": "https://doi.org/10.1080/00130095.2026.2766141",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/jeg/lbag084": {
+      "title": "Innovation and regional development: the impact of patenting on labor market outcomes",
+      "journal": "Journal of Economic Geography",
+      "link": "https://doi.org/10.1093/jeg/lbag084",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70428": {
+      "title": "Beyond the VSL: Valuing Road Safety Risks Across Multiple Injury Severity Levels Under Model Specification Uncertainty",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70428",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70440": {
+      "title": "Socio‐Technical Risk‐Informed AI‐Driven Automation Trustworthiness Evaluation: Part 2‐Methodological and Computational Framework, and Application to an AI‐Driven Automated Firewatch System in Nuclear Power Plants",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70440",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70441": {
+      "title": "Informative Climate Change Analysis Needs to Account for Both Heat and Cold Deaths",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70441",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70403": {
+      "title": "Mobility After Hurricane Helene: How Storm Severity, Sociodemographic Context, and Public Sentiment Shape Post‐Disaster Travel Patterns",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70403",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70434": {
+      "title": "Economic Exhaustion",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70434",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70444": {
+      "title": "Plausible Wrong Answers: Silent Failure in Regional Consequence Modeling and the Case for Falsifiable End‐to‐End Claims",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70444",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70443": {
+      "title": "Organizational Conversion of Risk Information Into Collective Evacuation: A Configurational‐Process Analysis of Geological Hazards",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70443",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1111/risa.70421": {
+      "title": "Hierarchical Bayesian Networks for Global Disaster Vulnerability Assessment: Uncovering Upper State Amplification and Structural Interactions",
+      "journal": "Risk Analysis",
+      "link": "https://doi.org/10.1111/risa.70421",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1002/gsj.70035": {
+      "title": "Perspective: AGENCY BEYOND WORDS— Multimodality in global strategy",
+      "journal": "Global Strategy Journal",
+      "link": "https://doi.org/10.1002/gsj.70035",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ser/mwag081": {
+      "title": "Regional growth coalitions and the making of Germany’s innovation economy",
+      "journal": "Socio-Economic Review",
+      "link": "https://doi.org/10.1093/ser/mwag081",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ser/mwag074": {
+      "title": "More faith than facts: configurations of inflated trust in interorganizational relationships",
+      "journal": "Socio-Economic Review",
+      "link": "https://doi.org/10.1093/ser/mwag074",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ser/mwag078": {
+      "title": "Making rules work: the making of Colorado’s legal cannabis market",
+      "journal": "Socio-Economic Review",
+      "link": "https://doi.org/10.1093/ser/mwag078",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
+    },
+    "10.1093/ser/mwag079": {
+      "title": "Price signals and credit penalties in the home insurance market",
+      "journal": "Socio-Economic Review",
+      "link": "https://doi.org/10.1093/ser/mwag079",
+      "published": "2026-11-30",
+      "first_seen": "2026-12-07T21:21:08.596284+00:00"
     }
   },
-  "last_run": "2026-11-30T20:45:54.616733+00:00"
+  "last_run": "2026-12-07T21:21:08.596284+00:00"
 }
