@@ -31289,12 +31289,390 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-07T11:37:25.450408+00:00"
+    },
+    "10.1016/j.obhdp.2026.104540": {
+      "title": "The speeding fine: Fast attitude change impairs trust",
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "abs_journal_title": "Organizational Behavior and Human Decision Processes",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1111/1475-679x.70099": {
+      "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
+      "journal": "Journal of Accounting Research",
+      "abs_journal_title": "Journal of Accounting Research",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/isre.2023.0613": {
+      "title": "A Structural Analysis of Bitcoin Cash’s Emergency Difficulty Adjustment Algorithm",
+      "journal": "Information Systems Research",
+      "abs_journal_title": "Information Systems Research",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1111/ehr.70172": {
+      "title": "Review of periodical literature for 2025: (iv) 1700–1850",
+      "journal": "The Economic History Review",
+      "abs_journal_title": "Economic History Review",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1177/00380385261497647": {
+      "title": "Political ideologies and beliefs about paid work’s impact on mental and physical health",
+      "journal": "Sociology",
+      "abs_journal_title": "Sociology",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1007/s11192-026-05885-7": {
+      "title": "FRAME: from responsible metrics to responsible research evaluation",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1007/s11192-026-05914-5": {
+      "title": "Altmetric analysis of retracted open access articles in India",
+      "journal": "Scientometrics",
+      "abs_journal_title": "Scientometrics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1007/s11142-026-10004-1": {
+      "title": "YouTube influencers as information intermediaries",
+      "journal": "Review of Accounting Studies",
+      "abs_journal_title": "Review of Accounting Studies",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00343404.2026.2751525": {
+      "title": "Policy fragmentation and NEET outcomes in England: temporal dynamics, place and institutional boundaries",
+      "journal": "Regional Studies",
+      "abs_journal_title": "Regional Studies",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00343404.2026.2754144": {
+      "title": "Mission-oriented industrial policy: between ambition, implementation and regional development",
+      "journal": "Regional Studies",
+      "abs_journal_title": "Regional Studies",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00343404.2026.2751524": {
+      "title": "Knowledge-intensive business service networks and the commercialisation of circular business model innovation",
+      "journal": "Regional Studies",
+      "abs_journal_title": "Regional Studies",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00343404.2026.2766008": {
+      "title": "Artificial intelligence: A driver of inclusive development and shared prosperity for the Global South",
+      "journal": "Regional Studies",
+      "abs_journal_title": "Regional Studies",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/mnsc.2025.02917": {
+      "title": "Understanding Negative Risk-Return Trade-Offs",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/mnsc.2024.07984": {
+      "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/mnsc.2024.06088": {
+      "title": "Capturing Firm Economic Events",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001444": {
+      "title": "When self-lovers love others: The impacts of narcissistic leaders’ empathetic behavior on follower attributions, task performance, and leader effectiveness.",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001447.supp": {
+      "title": "Supplemental Material for Uniquely Self-Absorbed: Examining the Nature and Consequences of Profiles of Employee Narcissism",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001454.supp": {
+      "title": "Supplemental Material for Optimizing Forced-Choice Measurement: An Empirical Study on the Impact of Block Size and Response Format",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001450.supp": {
+      "title": "Supplemental Material for Brittle Cohesion: When the Retention Benefits of Relationship-Oriented Human Resource Practices Become Fragile Under Compositional Disruption",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001460.supp": {
+      "title": "Supplemental Material for Affirmation or Categorization? Heterogeneous Effects of Multiculturalism on Racial Minorities’ Experiences of Identity Threat and Organizational Interest",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001443": {
+      "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001456": {
+      "title": "Exploring the asymmetric reciprocal relationship between job attitudes and performance: A 50-year continuous time meta-analysis of panel studies.",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1037/apl0001435": {
+      "title": "Blessing in disguise: Membership change and human capital resource utilization.",
+      "journal": "Journal of Applied Psychology",
+      "abs_journal_title": "Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.5465/amj.2024.0499": {
+      "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
+      "journal": "Academy of Management Journal",
+      "abs_journal_title": "Academy of Management Journal",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1177/10591478261516686": {
+      "title": "EXPRESS: Flexible Pricing of Extended Warranties",
+      "journal": "Production and Operations Management",
+      "abs_journal_title": "Production and Operations Management",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1177/01708406261511708": {
+      "title": "Navigating Particularity-Generality Tensions in Qualitative Writing",
+      "journal": "Organization Studies",
+      "abs_journal_title": "Organization Studies",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1007/s10107-026-02432-3": {
+      "title": "Provably convergent stochastic fixed-point algorithm for free-support Wasserstein barycenter of continuous non-parametric measures",
+      "journal": "Mathematical Programming",
+      "abs_journal_title": "Mathematical Programming",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1007/s10107-026-02445-y": {
+      "title": "Maximal monotonicity of piecewise polyhedral mappings",
+      "journal": "Mathematical Programming",
+      "abs_journal_title": "Mathematical Programming",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2701435": {
+      "title": "Testing High-Dimensional Spatial Sign Covariance Matrices based on the Eigenvector Empirical Spectral Distribution",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2767170": {
+      "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2766610": {
+      "title": "Semiparametric Inference for Covariate-Adaptive Randomization without Ad-hoc Discretization",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2764376": {
+      "title": "Projective Kernel Two-Sample Test in High Dimensions",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2770186": {
+      "title": "Modeling the Golden Health Index",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2766214": {
+      "title": "How should we aggregate ratings? Accounting for personal rating scales via Wasserstein barycenters",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2767166": {
+      "title": "Federated PCA and Estimation for Spiked Covariance Matrices: Optimal Rates and Efficient Algorithm",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2773774": {
+      "title": "Deep Transfer Learning: Model Framework and Error Analysis",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2773773": {
+      "title": "Consistent Selection of the Number of Groups in Panel Models via Cross-Validation",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/01621459.2026.2773775": {
+      "title": "Bayesian joint factor analysis and clustering in spatial transcriptomics",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1111/jmcb.70111": {
+      "title": "The Green Metamorphosis of a Small Open Economy\n                    <sup>a</sup>",
+      "journal": "Journal of Money, Credit and Banking",
+      "abs_journal_title": "Journal of Money, Credit and Banking",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1111/jmcb.70112": {
+      "title": "Do Exchange Rates Absorb Demand Shocks at the ZLB?",
+      "journal": "Journal of Money, Credit and Banking",
+      "abs_journal_title": "Journal of Money, Credit and Banking",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1111/joms.70193": {
+      "title": "From Pendulum Swings to a Many‐Valued Logic in Leadership",
+      "journal": "Journal of Management Studies",
+      "abs_journal_title": "Journal of Management Studies",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1177/02683962261513373": {
+      "title": "From data to intelligence: 40 years of the Journal of Information Technology (JIT)",
+      "journal": "Journal of Information Technology",
+      "abs_journal_title": "Journal of Information Technology",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/07350015.2026.2766435": {
+      "title": "Option-Implied Risk Premia and Cryptocurrency Market Regimes",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1002/gsj.70036": {
+      "title": "Within‐industry reputation spillovers: The role of multiple categorization and industry‐specific country reputation",
+      "journal": "Global Strategy Journal",
+      "abs_journal_title": "Global Strategy Journal",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00130095.2026.2766141": {
+      "title": "The Gritty Door: Hustling the Asset Economy from Below",
+      "journal": "Economic Geography",
+      "abs_journal_title": "Economic Geography",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00130095.2026.2756435": {
+      "title": "Economic Geography in China: Historic Threads, National Imprints, and Global Engagement",
+      "journal": "Economic Geography",
+      "abs_journal_title": "Economic Geography",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1080/00076791.2026.2739286": {
+      "title": "Studying the gender gap à la Claudia Goldin: A historical perspective on women’s work in Italy",
+      "journal": "Business History",
+      "abs_journal_title": "Business History",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1086/745262": {
+      "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
+      "journal": "The Journal of Politics",
+      "abs_journal_title": "Journal of Politics",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1016/j.ejor.2026.11.040": {
+      "title": "When does a supplier encroach or exit? The roles of direct channel cost efficiency and retailer store-brand introduction",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1016/j.obhdp.2026.104547": {
+      "title": "Editorial Board",
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "abs_journal_title": "Organizational Behavior and Human Decision Processes",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/opre.2023.0615.cd": {
+      "title": "Software and Data for “Two-Stage Learning to Branch in Branch-Price-and-Cut Algorithms for Solving Vehicle Routing Problems Exactly\"",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-01-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/opre.2023.0513.cd": {
+      "title": "Software and Data for “Pricing Shared Rides”",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-01-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/opre.2024.1273.cd": {
+      "title": "Software and Data for “Assortment Optimization Under History-Dependent Effects”",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-01-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
+    },
+    "10.1287/opre.2024.0761.cd": {
+      "title": "Software and Data for “An Efficient Algorithm for Continuous Bi-Criteria Traffic Assignment”",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-01-01",
+      "first_seen": "2026-12-08T13:11:20.423437+00:00"
     }
   },
-  "last_run": "2026-12-07T11:37:25.450408+00:00",
+  "last_run": "2026-12-08T13:11:20.423437+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-07"
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-08"
   }
 }
