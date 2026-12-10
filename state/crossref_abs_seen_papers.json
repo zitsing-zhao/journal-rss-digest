@@ -32024,12 +32024,285 @@
       "abs_journal_title": "Operations Research",
       "published_date": "2026-09-01",
       "first_seen": "2026-12-09T14:48:40.443861+00:00"
+    },
+    "10.1016/s0377-2217(26)01009-x": {
+      "title": "Editorial Board",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1016/j.jfineco.2026.104422": {
+      "title": "Editorial Board",
+      "journal": "Journal of Financial Economics",
+      "abs_journal_title": "Journal of Financial Economics",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/jofi.70108": {
+      "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+      "journal": "The Journal of Finance",
+      "abs_journal_title": "Journal of Finance",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1002/smj.70138": {
+      "title": "Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index",
+      "journal": "Strategic Management Journal",
+      "abs_journal_title": "Strategic Management Journal",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1002/smj.70141": {
+      "title": "Confronting grand challenges: Nonprofit actors, impartial advocacy, and the orchestration of a new industry",
+      "journal": "Strategic Management Journal",
+      "abs_journal_title": "Strategic Management Journal",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1002/smj.70149": {
+      "title": "Abduction in strategic management research: A framework for disciplined inquiry in the\n                    <scp>AI</scp>\n                    era",
+      "journal": "Strategic Management Journal",
+      "abs_journal_title": "Strategic Management Journal",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1287/opre.2024.1065": {
+      "title": "Robustness of Online Inventory Balancing to Inventory Shocks",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1287/opre.2024.1051": {
+      "title": "Online Learning for Equilibrium Pricing in Markets under Incomplete Information",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1287/opre.2024.1565": {
+      "title": "An Algorithm for the Assignment Game Beyond Additive Valuations",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1287/opre.2025.2572": {
+      "title": "A Finite Time Analysis of Quantile Temporal Difference Algorithm for Distributional Reinforcement Learning",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70450": {
+      "title": "The Fire Paradox: A Risk Versus Risk Perspective on Collective Efficacy, Emotional Responses, and Prescribed Fire Support",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70424": {
+      "title": "Safety First: Flight Speed Control Policies for Safe and Coordinated Drone‐Truck Scheduling in Densely Populated Areas",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70431": {
+      "title": "Multilevel Modeling and Clustering of Risk Perceptions of Climate and Severe Weather and Natural Hazard Preparedness Across Countries",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70445": {
+      "title": "Influence of Drilling‐Frequency Assumptions on Modeled Intrusion Risk in WIPP Performance Assessments",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70448": {
+      "title": "Factors Responsible for Texas Boil Water Notifications During Winter Storm Uri",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70446": {
+      "title": "Does Explainable AI‐Driven Personalized Health Risk Communication Motivate Healthy Behavior Intention?",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70409": {
+      "title": "AI‐Assisted Methodological Review of Documents Making Causal Claims About Health Risks",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s0022109026103573": {
+      "title": "Voting Rationales",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "abs_journal_title": "Journal of Financial and Quantitative Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s0022109026103561": {
+      "title": "Production-Based Option Pricing",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "abs_journal_title": "Journal of Financial and Quantitative Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s0022109026103585": {
+      "title": "Pre-IPO Analyst Coverage: Information Production or Hype?",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "abs_journal_title": "Journal of Financial and Quantitative Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s002210902610355x": {
+      "title": "NGO Activism: Exposure vs. Influence",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "abs_journal_title": "Journal of Financial and Quantitative Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s0022109026103627": {
+      "title": "Managerial Incentives and Share Repurchase Decisions: Evidence from Global Board Reforms",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "abs_journal_title": "Journal of Financial and Quantitative Analysis",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/isj.70074": {
+      "title": "Issue Information",
+      "journal": "Information Systems Journal",
+      "abs_journal_title": "Information Systems Journal",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1017/s000712342610180x": {
+      "title": "Women Politicians’ Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews",
+      "journal": "British Journal of Political Science",
+      "abs_journal_title": "British Journal of Political Science",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1093/rfs/hhag104": {
+      "title": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
+      "journal": "The Review of Financial Studies",
+      "abs_journal_title": "Review of Financial Studies",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/jofi.70103": {
+      "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+      "journal": "The Journal of Finance",
+      "abs_journal_title": "Journal of Finance",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.2308/tar-2023-0733": {
+      "title": "Customer Relative Performance Evaluation",
+      "journal": "The Accounting Review",
+      "abs_journal_title": "Accounting Review",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1057/s41267-026-00931-1": {
+      "title": "Correction: Third-country MNEs, trade wars, and competitive opportunities: a real-options perspective",
+      "journal": "Journal of International Business Studies",
+      "abs_journal_title": "Journal of International Business Studies",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1086/745310": {
+      "title": "Neither Inevitable nor Unidirectional: Intergenerational Ethnic Attrition Among Hispanics and Asians in the US",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.5465/amr.2026.1420": {
+      "title": "Championing the Best New Ideas in Management",
+      "journal": "Academy of Management Review",
+      "abs_journal_title": "Academy of Management Review",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/risa.70442": {
+      "title": "Quantifying Epistemic Uncertainty in Vulnerability Modeling for Seismic Risk Assessment in Data‐Scarce Environments: A Constrained Data‐Informed Approach",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/padm.70103": {
+      "title": "Structured Diversification in Public Administration and Public Management: A Century of Topics, 1926–2025",
+      "journal": "Public Administration",
+      "abs_journal_title": "Public Administration",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1111/padm.70100": {
+      "title": "From Solo to Ensemble: How Street‐Level Bureaucrats'\n                    <scp>PSM</scp>\n                    Trickles Out to Affect Citizens' Prosocial Behavior",
+      "journal": "Public Administration",
+      "abs_journal_title": "Public Administration",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1080/01621459.2026.2771549": {
+      "title": "Statistical Inference for Differentially Private Stochastic Gradient Descent",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1080/01621459.2026.2773551": {
+      "title": "Integrating RCTs, RWD, and AI/ML: A Statistical Perspective on Next-Generation Evidence Synthesis",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1080/01621459.2026.2774493": {
+      "title": "Bayes-assisted Confidence Regions: Focal Point Estimator and Bounded-influence Priors",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1016/j.jfi.2026.101239": {
+      "title": "The role of CDS in stock market efficiency",
+      "journal": "Journal of Financial Intermediation",
+      "abs_journal_title": "Journal of Financial Intermediation",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1016/j.jet.2026.106290": {
+      "title": "Waiting for Trade in Markets with Aggregate Uncertainty",
+      "journal": "Journal of Economic Theory",
+      "abs_journal_title": "Journal of Economic Theory",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
+    },
+    "10.1016/j.ejor.2026.11.044": {
+      "title": "Gender effects on microfinance social efficiency: A robust approach incorporating undesirable outputs",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-10T16:49:41.807390+00:00"
     }
   },
-  "last_run": "2026-12-09T14:48:40.443861+00:00",
+  "last_run": "2026-12-10T16:49:41.807390+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-09"
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-10"
   }
 }
