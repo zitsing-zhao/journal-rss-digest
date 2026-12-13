@@ -32570,12 +32570,54 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-12T14:45:26.260807+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106666": {
+      "title": "Venture formalization in postcolonial states: The village as an informal institutional filter",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106681": {
+      "title": "Accelerated entrepreneurship: Towards an algorithmic capabilities theory",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
+    },
+    "10.1016/j.leaqua.2026.102018": {
+      "title": "From leadership networks toward co-constructed leadership/followership: what network studies can (and cannot) tell us about leading and following",
+      "journal": "The Leadership Quarterly",
+      "abs_journal_title": "Leadership Quarterly",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
+    },
+    "10.1016/j.leaqua.2026.102030": {
+      "title": "A problematizing review of two decades of authentic leadership research",
+      "journal": "The Leadership Quarterly",
+      "abs_journal_title": "Leadership Quarterly",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
+    },
+    "10.1016/j.jinteco.2026.104362": {
+      "title": "Trading around geopolitics",
+      "journal": "Journal of International Economics",
+      "abs_journal_title": "Journal of International Economics",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
+    },
+    "10.1016/j.jcorpfin.2026.103128": {
+      "title": "The redistribution of bank risk in an aging economy",
+      "journal": "Journal of Corporate Finance",
+      "abs_journal_title": "Journal of Corporate Finance",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-13T13:19:05.815145+00:00"
     }
   },
-  "last_run": "2026-12-12T14:45:26.260807+00:00",
+  "last_run": "2026-12-13T13:19:05.815145+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-12"
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13"
   }
 }
