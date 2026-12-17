@@ -33228,12 +33228,229 @@
       "abs_journal_title": "Journal of Political Economy",
       "published_date": "2026-11-01",
       "first_seen": "2026-12-16T11:45:55.939895+00:00"
+    },
+    "10.1016/j.respol.2026.105680": {
+      "title": "The role of firms in the emergence of complementary innovation ecosystems — An architectural perspective",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1016/j.joi.2026.101915": {
+      "title": "Tiered funding and research profiles: A long-term comparison of the Young Scientists Fund of the National Natural Science Foundation of China",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1016/j.joi.2026.101914": {
+      "title": "The prize premium in publishing timelines",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1016/j.joi.2026.101910": {
+      "title": "DeepTimeCiteX: An explainable deep learning framework for classification of citation trajectories of scientific publications",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1007/s11142-026-10002-3": {
+      "title": "Incongruent CEO facial expressions and analyst forecast dispersion",
+      "journal": "Review of Accounting Studies",
+      "abs_journal_title": "Review of Accounting Studies",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1002/smj.70148": {
+      "title": "Using mixed methods in abductive research",
+      "journal": "Strategic Management Journal",
+      "abs_journal_title": "Strategic Management Journal",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1287/mnsc.2024.07861": {
+      "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1287/mnsc.2025.00523": {
+      "title": "How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1287/mnsc.2025.00285": {
+      "title": "FX Hedging, Currency Choice, and Dollar Dominance",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1086/745386": {
+      "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
+      "journal": "Journal of Political Economy",
+      "abs_journal_title": "Journal of Political Economy",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1086/745387": {
+      "title": "College Application Mistakes and the Design of Information Policies at Scale",
+      "journal": "Journal of Political Economy",
+      "abs_journal_title": "Journal of Political Economy",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1086/745388": {
+      "title": "Breaking the Spiral of Silence",
+      "journal": "Journal of Political Economy",
+      "abs_journal_title": "Journal of Political Economy",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1111/1475-679x.70098": {
+      "title": "In the Room Where It Happens: A Field Study of Corporate Tax Lobbying",
+      "journal": "Journal of Accounting Research",
+      "abs_journal_title": "Journal of Accounting Research",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.5465/amj.2024.0600": {
+      "title": "Innovation under Scrutiny: How Certifications Reorient Technological Search",
+      "journal": "Academy of Management Journal",
+      "abs_journal_title": "Academy of Management Journal",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/14719037.2026.2770851": {
+      "title": "What makes evidence valued by policymakers? The case of SSRA system influence on decision-making process in China",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/14719037.2026.2779299": {
+      "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1111/padm.70104": {
+      "title": "Network Position and Urban Environmental Innovation: The Moderating Role of Local Government Competition",
+      "journal": "Public Administration",
+      "abs_journal_title": "Public Administration",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1093/jeea/jvag082": {
+      "title": "The Seeds of Ideology: Historical Immigration and Political Preferences in the United States,",
+      "journal": "Journal of the European Economic Association",
+      "abs_journal_title": "Journal of the European Economic Association",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/01621459.2026.2767856": {
+      "title": "Learning Robust Treatment Rules for Censored Data",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1111/jmcb.70117": {
+      "title": "Monetary Policy and the Wealth Distribution",
+      "journal": "Journal of Money, Credit and Banking",
+      "abs_journal_title": "Journal of Money, Credit and Banking",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2777900": {
+      "title": "Tail-oriented Factor Models Using Expectiles",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2776106": {
+      "title": "Robust Bayesian VARs through Power Posteriors*",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2735064": {
+      "title": "Quantile Treatment Effects in High Dimensional Panel Data",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2776107": {
+      "title": "Multifractal Cryptocurrencies",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2776108": {
+      "title": "Marriage, Market Productivity, and Inequality in the United States, 1970–2021*",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2776940": {
+      "title": "Efficient outlier detection and robust estimation for large time series databases",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2770658": {
+      "title": "Discrete Time-to-Event Regression Analysis Under Left-Truncation with Applications to Consumer Finance",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/07350015.2026.2777902": {
+      "title": "A computationally efficient multivariate volatility model for many assets",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1080/0960085x.2026.2775862": {
+      "title": "The iron fist and the helping hand: how algorithmic control and algorithmic matching interact to shape workers’ trust in a crowdwork platform",
+      "journal": "European Journal of Information Systems",
+      "abs_journal_title": "European Journal of Information Systems",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1162/qss.a.530": {
+      "title": "Co-authors' quantified contribution claims to scientific publications and bibliometric counting methods",
+      "journal": "Quantitative Science Studies",
+      "abs_journal_title": "Quantitative Science Studies",
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1016/j.jinteco.2026.104363": {
+      "title": "Currency risk under capital controls",
+      "journal": "Journal of International Economics",
+      "abs_journal_title": "Journal of International Economics",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-17T05:45:21.714646+00:00"
     }
   },
-  "last_run": "2026-12-16T11:45:55.939895+00:00",
+  "last_run": "2026-12-17T05:45:21.714646+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-16"
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-17"
   }
 }
