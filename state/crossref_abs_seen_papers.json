@@ -33445,12 +33445,285 @@
       "abs_journal_title": "Journal of International Economics",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-17T05:45:21.714646+00:00"
+    },
+    "10.1016/j.joi.2026.101920": {
+      "title": "Inferring the hidden structure of scientific knowledge flows from citation networks",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.jfineco.2026.104425": {
+      "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
+      "journal": "Journal of Financial Economics",
+      "abs_journal_title": "Journal of Financial Economics",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.obhdp.2026.104539": {
+      "title": "Prediction horizon effects on trend forecasts",
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "abs_journal_title": "Organizational Behavior and Human Decision Processes",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.2308/tar-2024-0724": {
+      "title": "The Dynamic Effects of Demand and Supply Disturbances on the Aggregate Earnings-Returns Relation",
+      "journal": "The Accounting Review",
+      "abs_journal_title": "Accounting Review",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1287/mnsc.2022.02063": {
+      "title": "Jumping to Conclusions: The Myopic Feedback Effect of Credit Score Reminders",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1287/mnsc.2024.08865": {
+      "title": "Dynamic Resource Allocation with Recovering Rewards Under Nonstationary Arrivals",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1287/isre.2024.1524": {
+      "title": "So You Think You are Safe? Implications of Quality Uncertainty in Security Software",
+      "journal": "Information Systems Research",
+      "abs_journal_title": "Information Systems Research",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1111/risa.70425": {
+      "title": "Understanding Coastal Relocation: Linking Survey‐Based Preferences and Place‐Based Conditions",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1111/risa.70454": {
+      "title": "Correction to “Health Shocks, Perceived Mortality Risk, and Financial Preferences: Longitudinal Evidence From Share”",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1093/rof/rfag061": {
+      "title": "Forecasting Realized Volatility from Option Prices: A Structural Approach",
+      "journal": "Review of Finance",
+      "abs_journal_title": "Review of Finance",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/14719037.2026.2778620": {
+      "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/14719037.2026.2778621": {
+      "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/14719037.2026.2773098": {
+      "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1177/10591478261520106": {
+      "title": "EXPRESS: Toward a World of Gender Equality: The Importance of Board Gender Diversity Regulation to Supply Chain Contracting",
+      "journal": "Production and Operations Management",
+      "abs_journal_title": "Production and Operations Management",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1177/10591478261520446": {
+      "title": "EXPRESS: Meals on Autonomous Wheels: Delivery with Vehicle-Customer Coordination",
+      "journal": "Production and Operations Management",
+      "abs_journal_title": "Production and Operations Management",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1177/10591478261520107": {
+      "title": "EXPRESS: Generative AI on Digital Content Platforms: Implications for Content Creation, Advertising, and Innovation",
+      "journal": "Production and Operations Management",
+      "abs_journal_title": "Production and Operations Management",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/01621459.2026.2776109": {
+      "title": "MATES: Multi-view Aggregated Two-Sample Test",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/01621459.2026.2778080": {
+      "title": "Identifying Optimal Schistosomiasis Treatment Sequences for Mass Drug Administration Using Direct and Indirect Effects in Spatiotemporal Trials",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/01621459.2026.2780967": {
+      "title": "Conditional Mean Dependence Testing and Measure for Random Objects",
+      "journal": "Journal of the American Statistical Association",
+      "abs_journal_title": "Journal of the American Statistical Association",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/07350015.2026.2724956": {
+      "title": "Winsorized Mean Matrix Factor Model",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/07350015.2026.2777899": {
+      "title": "Forecast Relative Error Decompositions with an Application to Cyber Risk",
+      "journal": "Journal of Business &amp; Economic Statistics",
+      "abs_journal_title": "Journal of Business and Economic Statistics",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1111/gove.70165": {
+      "title": "The Politics of Discretion and the Role of Judicial Review in Democratic Governance",
+      "journal": "Governance",
+      "abs_journal_title": "Governance",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1017/s0266466626100747": {
+      "title": "SERIAL DEPENDENCE AND PERSISTENCE ROBUST INFERENCE IN PREDICTIVE REGRESSIONS",
+      "journal": "Econometric Theory",
+      "abs_journal_title": "Econometric Theory",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1080/00076791.2026.2767157": {
+      "title": "Remediation of historical interpretation: How do digital media reshape the conditions of historical research?",
+      "journal": "Business History",
+      "abs_journal_title": "Business History",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1017/s0003055426102251": {
+      "title": "Does the Built Environment Shape Voter Participation? Learning from Polling Place Imagery in Mexico",
+      "journal": "American Political Science Review",
+      "abs_journal_title": "American Political Science Review",
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1905": {
+      "title": "The Econometrics of Crosswalks: With an Application to Political Polarization",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1907": {
+      "title": "Tax Heterogeneity and Misallocation",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1911": {
+      "title": "Policy Design in Experiments with Unknown Interference",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1908": {
+      "title": "Inference in Auctions with Many Bidders Using Transaction Prices",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1906": {
+      "title": "Heterogeneous Impacts of Trade Shocks on Workers",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1903": {
+      "title": "Causal Inference in Possibly Nonlinear Factor Models",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1904": {
+      "title": "Bounds on Average Effects in Discrete Choice Panel Data Models",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1910": {
+      "title": "Affirmative Action’s Cumulative Fractional Assignments",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1912": {
+      "title": "A Rationalization of the Weak Generalized Axiom of Revealed Preference",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1162/rest.a.1909": {
+      "title": "A Flexible, Heterogeneous Treatment Effects Difference-in-Differences Estimator for Repeated Cross-Sections",
+      "journal": "Review of Economics and Statistics",
+      "abs_journal_title": "Review of Economics and Statistics",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.jacceco.2026.101971": {
+      "title": "Costly dissent and information transmission",
+      "journal": "Journal of Accounting and Economics",
+      "abs_journal_title": "Journal of Accounting and Economics",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.leaqua.2026.102016": {
+      "title": "Causal mechanisms in theory building",
+      "journal": "The Leadership Quarterly",
+      "abs_journal_title": "Leadership Quarterly",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.lrp.2026.102722": {
+      "title": "REAPING WHAT THEY DID NOT SOW: UNDERSTANDING THE CONDITIONS FOR MINTZBERG'S EMERGENT STRATEGY",
+      "journal": "Long Range Planning",
+      "abs_journal_title": "Long Range Planning",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
+    },
+    "10.1016/j.jcorpfin.2026.103130": {
+      "title": "The hidden costs of tax incentives: compliance frictions and imperfect take-up among small firms",
+      "journal": "Journal of Corporate Finance",
+      "abs_journal_title": "Journal of Corporate Finance",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-18T05:11:34.985467+00:00"
     }
   },
-  "last_run": "2026-12-17T05:45:21.714646+00:00",
+  "last_run": "2026-12-18T05:11:34.985467+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-17"
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-18"
   }
 }
