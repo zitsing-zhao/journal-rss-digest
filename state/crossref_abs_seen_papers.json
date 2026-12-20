@@ -33928,12 +33928,68 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-19T05:02:24.682688+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106684": {
+      "title": "Gradient judgment: Microfoundations and AI boundaries",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.jsis.2026.102010": {
+      "title": "Behavioral visibility in organizational processes: foundational, transformational, and continual capabilities for value creation",
+      "journal": "The Journal of Strategic Information Systems",
+      "abs_journal_title": "Journal of Strategic Information Systems",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.joi.2026.101911": {
+      "title": "Computational research orientations, innovation profiles, and recognition in cancer research",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.joi.2026.101912": {
+      "title": "Beyond pairwise distance: cognitive traversal distance as a holistic measure of scientific novelty",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1111/isj.70073": {
+      "title": "Empowering Refugees With Self‐Sovereign Identity: A Design Science Study",
+      "journal": "Information Systems Journal",
+      "abs_journal_title": "Information Systems Journal",
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.jcorpfin.2026.103131": {
+      "title": "Gender tenure gap and equity prices",
+      "journal": "Journal of Corporate Finance",
+      "abs_journal_title": "Journal of Corporate Finance",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.ejor.2026.12.011": {
+      "title": "Graph model for conflict analysis under probabilistic linguistic environment: A three-way decision interaction perspective with behavioral analysis",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.ejor.2026.12.007": {
+      "title": "Evidence-driven ambiguity sets for robust optimization with E-values",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-20T04:53:29.237501+00:00"
     }
   },
-  "last_run": "2026-12-19T05:02:24.682688+00:00",
+  "last_run": "2026-12-20T04:53:29.237501+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-18",
-    "end_date": "2026-12-19"
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20"
   }
 }
