@@ -33984,12 +33984,47 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-20T04:53:29.237501+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106683": {
+      "title": "Makerspaces and their value for regional firm formation",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-21T05:27:44.510962+00:00"
+    },
+    "10.1080/14719037.2026.2781448": {
+      "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools",
+      "journal": "Public Management Review",
+      "abs_journal_title": "Public Management Review",
+      "published_date": "2026-12-20",
+      "first_seen": "2026-12-21T05:27:44.510962+00:00"
+    },
+    "10.1111/joms.70200": {
+      "title": "The Neglected Side of Leadership: Examining How Leaders' Perceptions of Team Prosocial Motivation and Team Performance Shape Their Other‐ and Self‐Oriented Perceptions and Behaviours",
+      "journal": "Journal of Management Studies",
+      "abs_journal_title": "Journal of Management Studies",
+      "published_date": "2026-12-20",
+      "first_seen": "2026-12-21T05:27:44.510962+00:00"
+    },
+    "10.1177/10422587261512692": {
+      "title": "Socialist Institutions and Entrepreneurship in China: A Review and Content Analysis",
+      "journal": "Entrepreneurship Theory and Practice",
+      "abs_journal_title": "Entrepreneurship Theory and Practice",
+      "published_date": "2026-12-19",
+      "first_seen": "2026-12-21T05:27:44.510962+00:00"
+    },
+    "10.1111/ajps.70098": {
+      "title": "The Lorax Problem: Guardianship of Nature",
+      "journal": "American Journal of Political Science",
+      "abs_journal_title": "American Journal of Political Science",
+      "published_date": "2026-12-19",
+      "first_seen": "2026-12-21T05:27:44.510962+00:00"
     }
   },
-  "last_run": "2026-12-20T04:53:29.237501+00:00",
+  "last_run": "2026-12-21T05:27:44.510962+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-20"
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-21"
   }
 }
