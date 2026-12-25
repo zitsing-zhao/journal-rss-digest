@@ -34586,12 +34586,299 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-24T06:04:11.896631+00:00"
+    },
+    "10.1016/j.respol.2026.105692": {
+      "title": "Visa uncertainty and the selection of skilled immigrant workers: Evidence from the H-1B lotteries",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.respol.2026.105691": {
+      "title": "User innovators' unfairness perceptions when firms commercialize their innovations",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.respol.2026.105684": {
+      "title": "Stability without certainty: Firm R&amp;D choices and bureaucratic science, technology, and innovation activity amidst military coups",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.respol.2026.105697": {
+      "title": "Greening the host economy: Empirical evidence on knowledge spillovers from renewable energy FDI",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.respol.2026.105693": {
+      "title": "A new method for the early detection of important inventions",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106686": {
+      "title": "Staying engaged or distancing? Well-being trajectories and continued entrepreneurial engagement among academic entrepreneurs",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.jsis.2026.102011": {
+      "title": "How information technology reporting structure and IT-business alignment influence firm performance: New insights from a configurational perspective",
+      "journal": "The Journal of Strategic Information Systems",
+      "abs_journal_title": "Journal of Strategic Information Systems",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.joi.2026.101921": {
+      "title": "Not all sections are equal: LLM-assisted writing and scholarly impact",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.jeconom.2026.106371": {
+      "title": "Corrigendum to “Fast and accurate variational inference for models with many latent variables” [Journal of Econometrics,Volume 230, Issue 2, 339-362]",
+      "journal": "Journal of Econometrics",
+      "abs_journal_title": "Journal of Econometrics",
+      "published_date": "2027-02-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/mnsc.2025.01613": {
+      "title": "The Aggregated Equity Risk Premium",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/mnsc.2022.04076": {
+      "title": "Taking It Easy: Choosing Practice of Suboptimal Difficulty",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/mnsc.2025.05405": {
+      "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/mnsc.2024.07802": {
+      "title": "Dancing to the Same Tune: Commonality in Securities Lending Fees",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1093/rof/rfag065": {
+      "title": "The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks",
+      "journal": "Review of Finance",
+      "abs_journal_title": "Review of Finance",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1093/jeea/jvag088": {
+      "title": "On the Decision-Relevance of Subjective Beliefs,",
+      "journal": "Journal of the European Economic Association",
+      "abs_journal_title": "Journal of the European Economic Association",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1093/jopart/muag044": {
+      "title": "Digital Street-Level Discretion, Policy Domains, and Public Value Trade-offs",
+      "journal": "Journal of Public Administration Research and Theory",
+      "abs_journal_title": "Journal of Public Administration Research and Theory",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1093/jopart/muag043": {
+      "title": "Advancing Equity in Collaborative Governance Regimes: Community Assemblies as Deliberative Extensions",
+      "journal": "Journal of Public Administration Research and Theory",
+      "abs_journal_title": "Journal of Public Administration Research and Theory",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1111/jofi.70112": {
+      "title": "0DTE Option Pricing",
+      "journal": "The Journal of Finance",
+      "abs_journal_title": "Journal of Finance",
+      "published_date": "2026-12-23",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1111/risa.70427": {
+      "title": "The Likelihood of Holding High Climate Change Risk Perceptions Varies With Latitude",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-23",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1111/risa.70465": {
+      "title": "Remembering Daniel Kahneman: From the Psychology of Risk to the Practice of Risk Analysis",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-23",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1111/risa.70458": {
+      "title": "Machine Learning for Medication Error Risk Prevention: A Systematic Literature Review",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-23",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/isre.2026.resspot.v37.n4": {
+      "title": "Research Spotlights",
+      "journal": "Information Systems Research",
+      "abs_journal_title": "Information Systems Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1287/isre.2026.eb.v37n4": {
+      "title": "Editorial Board",
+      "journal": "Information Systems Research",
+      "abs_journal_title": "Information Systems Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.ejor.2026.12.024": {
+      "title": "Relax-and-Explore Kernel Search for the Multidimensional Multiple-choice Knapsack Problem: A new mixed-integer linear programming framework",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.ejor.2026.12.023": {
+      "title": "Dynamic constraint aggregation for the multiple-depot bus scheduling problem",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.ejor.2026.12.021": {
+      "title": "Distributionally robust chance constraints in radiotherapy treatment planning",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.ejor.2026.12.031": {
+      "title": "A robust multi-objective optimization framework for balancing cost efficiency and fairness in consensus reaching under uncertainty",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1016/j.ejor.2026.12.020": {
+      "title": "A Bayesian self-starting Hotelling T2 for online multivariate outlier detection",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/743797": {
+      "title": "The Media We Don’t Call Political",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/745586": {
+      "title": "Front Matter",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/745099": {
+      "title": "Contributors",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744094": {
+      "title": "<i>Who Pays for Diversity?: Why Programs Fail at Racial Equity and What to Do About It</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744086": {
+      "title": "<i>Trial by Treatment: Punishing Illness in an Age of Criminal Justice Reform</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744082": {
+      "title": "<i>The Kids Are Online: Confronting the Myths and Realities of Young Digital Life</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744095": {
+      "title": "<i>Making Sanctuary Cities: Migration, Citizenship, and Urban Governance</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744093": {
+      "title": "<i>Get It Out: On the Politics of Hysterectomy</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744084": {
+      "title": "<i>Freedom Train: Black Politics and the Story of Interracial Solidarity</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744092": {
+      "title": "<i>False Starts: The Segregated Lives of Preschoolers</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744088": {
+      "title": "<i>Doubled Up: Shared Households and the Precarious Lives of Families</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744091": {
+      "title": "<i>Body Factory: Exploiting University Athletes’ Healthcare for Profit in the Training Room</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1086/744089": {
+      "title": "<i>At Home in the City: Growing Old in Urban America</i>",
+      "journal": "American Journal of Sociology",
+      "abs_journal_title": "American Journal of Sociology",
+      "published_date": "2026-11-01",
+      "first_seen": "2026-12-25T05:59:22.301253+00:00"
     }
   },
-  "last_run": "2026-12-24T06:04:11.896631+00:00",
+  "last_run": "2026-12-25T05:59:22.301253+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-23",
-    "end_date": "2026-12-24"
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-25"
   }
 }
