@@ -34873,12 +34873,40 @@
       "abs_journal_title": "American Journal of Sociology",
       "published_date": "2026-11-01",
       "first_seen": "2026-12-25T05:59:22.301253+00:00"
+    },
+    "10.1111/1467-8551.70139": {
+      "title": "From Ambition to Practice: Advancing Interdisciplinary Research in Business and Management",
+      "journal": "British Journal of Management",
+      "abs_journal_title": "British Journal of Management",
+      "published_date": "2026-12-25",
+      "first_seen": "2026-12-26T05:51:20.181816+00:00"
+    },
+    "10.1016/j.ejor.2026.12.018": {
+      "title": "Robust maintenance management for degrading systems using Markov decision processes with parameter uncertainty",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-26T05:51:20.181816+00:00"
+    },
+    "10.1016/j.ejor.2026.12.026": {
+      "title": "Generalised range-adjusted efficiency measures for complex networks and general technologies with export and import of intermediate products and pollutants",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-26T05:51:20.181816+00:00"
+    },
+    "10.1016/j.ejor.2026.12.032": {
+      "title": "A hybrid spatio-temporal congestion prediction model based on multi-source real time traffic data",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-26T05:51:20.181816+00:00"
     }
   },
-  "last_run": "2026-12-25T05:59:22.301253+00:00",
+  "last_run": "2026-12-26T05:51:20.181816+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-25"
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26"
   }
 }
