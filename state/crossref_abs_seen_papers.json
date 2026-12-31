@@ -35433,12 +35433,243 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-30T06:13:39.264487+00:00"
+    },
+    "10.1016/j.respol.2026.105690": {
+      "title": "Corporate political activity and innovation: Imitative vs. innovative new product development in sub-Saharan Africa",
+      "journal": "Research Policy",
+      "abs_journal_title": "Research Policy",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1016/j.jbusvent.2026.106687": {
+      "title": "Just do it? A configurational approach to understanding entrepreneurial inaction among nascent entrepreneurs",
+      "journal": "Journal of Business Venturing",
+      "abs_journal_title": "Journal of Business Venturing",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1016/j.joi.2026.101909": {
+      "title": "Is similarity always beneficial? How structural homogeneity shapes disruptive output",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20240584": {
+      "title": "The Long-Run Effect of Air Pollution on Survival",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20230421": {
+      "title": "The Contribution of High-Skilled Immigrants to Innovation in the United States",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20230557": {
+      "title": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20241592": {
+      "title": "Self-Selection and the Diminishing Returns of Research",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20221434": {
+      "title": "Refugee Return and Conflict: Evidence from a Natural Experiment",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20221562": {
+      "title": "Quota Adjustment Process",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20240410": {
+      "title": "Myths, Morals, and Movies",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.117.1.i": {
+      "title": "Front Matter",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20231640": {
+      "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20240108": {
+      "title": "Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1257/aer.20250578": {
+      "title": "Associative Networks in Decision-Making",
+      "journal": "American Economic Review",
+      "abs_journal_title": "American Economic Review",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/opre.2025.1871": {
+      "title": "Achieving Coordination in Non-Cooperative Joint Replenishment Games",
+      "journal": "Operations Research",
+      "abs_journal_title": "Operations Research",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2026.00578": {
+      "title": "When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2025.00340": {
+      "title": "The Role of Top Managers in the Public Sector: Evidence from the English NHS",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2024.05550": {
+      "title": "The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2025.00490": {
+      "title": "Pricing and Informality: Evidence from Energy Theft in Brazil",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2023.00717": {
+      "title": "Nonstationary Bandit Learning via Predictive Sampling",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2025.00442": {
+      "title": "Market Efficiency When Machines Access Information",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2024.07459": {
+      "title": "Bargaining Power in the Market for Ideas",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2025.00836": {
+      "title": "A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1287/mnsc.2025.05068": {
+      "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1177/10422587261518093": {
+      "title": "Life After Business Failure: Effects of Financial Costs of Failure, Household-Based Ostracism, and Entrepreneurial Re-entry",
+      "journal": "Entrepreneurship Theory and Practice",
+      "abs_journal_title": "Entrepreneurship Theory and Practice",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1177/09500170261510313": {
+      "title": "How are dynamics of competition and collaboration in cultural work affected by platformisation? Evidence from Indian independent musicians",
+      "journal": "Work, Employment and Society",
+      "abs_journal_title": "Work, Employment and Society",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1177/00380385261516815": {
+      "title": "Anxiety Covering: Symbolic and Emotional Work in the Stagnating Plant-Based Food Transition",
+      "journal": "Sociology",
+      "abs_journal_title": "Sociology",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1111/risa.70449": {
+      "title": "Occurrence and Risk of Per‐and Polyfluoralkyl Substances (PFAS) in Surface and Groundwater in São Paulo State, Brazil",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1111/risa.70461": {
+      "title": "How a Multirisk Approach Differs From Classical Risk Analysis—Insights From a Complex Forest System",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1111/risa.70469": {
+      "title": "Cost‐Sensitive Transformer‐Based Multiclass Framework for Detecting Fake News",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1111/iere.70135": {
+      "title": "Targeted Reserve Requirements for Macroeconomic Stabilization",
+      "journal": "International Economic Review",
+      "abs_journal_title": "International Economic Review",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1111/risa.70464": {
+      "title": "How Human–AI Interaction Reconfigures Risk Cascading to Shape Project Performance in Public Linear Infrastructure Projects",
+      "journal": "Risk Analysis",
+      "abs_journal_title": "Risk Analysis",
+      "published_date": "2026-12-29",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1016/j.ejor.2026.12.017": {
+      "title": "Integrated wind farm layout and cable routing: Upper bounds and algorithms",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-31T06:11:27.150826+00:00"
     }
   },
-  "last_run": "2026-12-30T06:13:39.264487+00:00",
+  "last_run": "2026-12-31T06:11:27.150826+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-29",
-    "end_date": "2026-12-30"
+    "start_date": "2026-12-30",
+    "end_date": "2026-12-31"
   }
 }
