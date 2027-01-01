@@ -35664,12 +35664,89 @@
       "abs_journal_title": "European Journal of Operational Research",
       "published_date": "2026-12-01",
       "first_seen": "2026-12-31T06:11:27.150826+00:00"
+    },
+    "10.1016/j.joi.2026.101922": {
+      "title": "The publishing game: How editors, reviewers, and authors shape informetric dynamics",
+      "journal": "Journal of Informetrics",
+      "abs_journal_title": "Journal of Informetrics",
+      "published_date": "2027-03-01",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1287/mnsc.2024.08575": {
+      "title": "Politicians’ Green Incentives and External Auditing",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1287/mnsc.2025.02205": {
+      "title": "Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1287/mnsc.2023.04205": {
+      "title": "Charted Territory: Mapping the Cancer Genome and R&amp;D Decisions in the Pharmaceutical Industry",
+      "journal": "Management Science",
+      "abs_journal_title": "Management Science",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1111/iere.70136": {
+      "title": "Tax Evasion as Contingent Debt",
+      "journal": "International Economic Review",
+      "abs_journal_title": "International Economic Review",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1111/1911-3846.70111": {
+      "title": "How Is Monetary Policy Reflected in Corporate Earnings?",
+      "journal": "Contemporary Accounting Research",
+      "abs_journal_title": "Contemporary Accounting Research",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1111/bjir.70091": {
+      "title": "Stability Selection: How Technological Upgrading Restructures the Gendered Organisation of Time",
+      "journal": "British Journal of Industrial Relations",
+      "abs_journal_title": "British Journal of Industrial Relations",
+      "published_date": "2026-12-31",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1016/j.jinteco.2026.104366": {
+      "title": "Drivers of dollar share in foreign exchange reserves",
+      "journal": "Journal of International Economics",
+      "abs_journal_title": "Journal of International Economics",
+      "published_date": "2026-12-01",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1016/j.jcorpfin.2026.103133": {
+      "title": "Capital structure, debt contracting, and creditor takeover threats through credit bidding",
+      "journal": "Journal of Corporate Finance",
+      "abs_journal_title": "Journal of Corporate Finance",
+      "published_date": "2026-12-01",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1016/j.ejor.2026.12.014": {
+      "title": "Where, when, and how often: Dynamic and robust election campaigning",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
+    },
+    "10.1016/j.ejor.2026.12.027": {
+      "title": "Deployment and adaptive routing of autonomous vehicles for energy resilience in the aftermath of disruptions",
+      "journal": "European Journal of Operational Research",
+      "abs_journal_title": "European Journal of Operational Research",
+      "published_date": "2026-12-01",
+      "first_seen": "2027-01-01T06:43:45.053762+00:00"
     }
   },
-  "last_run": "2026-12-31T06:11:27.150826+00:00",
+  "last_run": "2027-01-01T06:43:45.053762+00:00",
   "last_mode": "created",
   "last_window": {
-    "start_date": "2026-12-30",
-    "end_date": "2026-12-31"
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-01"
   }
 }
